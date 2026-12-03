@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-03T21:29:15.091Z",
+  "updatedAt": "2026-12-03T21:45:11.653Z",
   "servers": [
     {
-      "id": "srv_mx82cnb8",
-      "name": "kh-v2ray-95",
-      "country": "kh",
+      "id": "srv_mx832gw1",
+      "name": "SVPN",
+      "country": "th",
       "method": "V2ray",
-      "tag": "Gaming Fast",
-      "host": "kh-v2ray-95.securenet4u.com",
+      "tag": "VIP Ultra",
+      "host": "svpn4june.sksvpn.shop",
       "sni": "metfone.com.kh",
       "port": "443",
       "user": "securenet",
       "pass": "123456",
-      "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
+      "payload": "",
       "ovpnCerts": {
         "ca": "",
         "cert": "",
         "key": "",
         "tlsAuth": ""
       },
-      "proxyHost": "",
+      "proxyHost": "172.64.151.167",
       "sslPort": "443",
       "proxyPort": "8080",
       "slowDnsPort": "5300",
@@ -38,15 +38,15 @@
         "proto": "vless",
         "network": "ws",
         "tls": "none",
-        "uuid": "e16dcd37-6635-47a7-b19d-37f4d1ee7e78",
+        "uuid": "0a5879b0-7cf3-47f4-a04a-d22774605a16",
         "path": "/",
         "sni": "metfone.com.kh"
       },
-      "usage": 57,
+      "usage": 25,
       "onlineUsers": 80,
       "downMbps": 350,
       "upMbps": 150,
-      "config": "vless://fa430b2e-b81d-41ae-9d9e-b39913073739@104.18.1.51:443?path=%2Fhyper%2Fv1&security=tls&encryption=none&insecure=0&host=iphone.hyper-node.site&fp=chrome&type=ws&allowInsecure=0&sni=iphone.hyper-node.site#SG_CK4-MKK_10%20%F0%9F%87%B8%F0%9F%87%AC"
+      "config": "vless://0a5879b0-7cf3-47f4-a04a-d22774605a16@svpn4june.sksvpn.shop:443?encryption=none&security=none&sni=metfone.com.kh&type=ws&path=%2F#SVPN"
     },
     {
       "id": "srv_mx7yz6wx",
