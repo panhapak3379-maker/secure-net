@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-03T19:02:08.379Z",
+  "servers": [
+    {
+      "id": "srv_mx7vpu1f",
+      "name": "Khmer",
+      "country": "kh",
+      "method": "V2ray",
+      "tag": "VIP Ultra",
+      "host": "kh81.securenet4u.com",
+      "port": "443",
+      "user": "securenet",
+      "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
+      "ovpnCerts": {
+        "ca": "",
+        "cert": "",
+        "key": "",
+        "tlsAuth": ""
+      },
+      "usage": 54,
+      "onlineUsers": 82,
+      "downMbps": 629,
+      "upMbps": 162,
+      "config": "vless://9730eda1-203e-45e6-a965-c370400dff3a@kh81.securenet4u.com:443?encryption=none&security=tls&sni=metfone.com.kh&type=ws&path=%2Fws#kh-v2ray-81"
+    }
+  ]
+}
