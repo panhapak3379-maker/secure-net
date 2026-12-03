@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-03T19:02:08.379Z",
+  "updatedAt": "2026-12-03T19:09:24.700Z",
   "servers": [
     {
-      "id": "srv_mx7vpu1f",
-      "name": "Khmer",
-      "country": "kh",
+      "id": "srv_mx7xi2ph",
+      "name": "Server Siam",
+      "country": "th",
       "method": "V2ray",
       "tag": "VIP Ultra",
-      "host": "kh81.securenet4u.com",
+      "host": "kh71.securenet4u.com",
       "port": "443",
       "user": "securenet",
       "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
@@ -17,11 +17,11 @@
         "key": "",
         "tlsAuth": ""
       },
-      "usage": 54,
-      "onlineUsers": 82,
-      "downMbps": 629,
-      "upMbps": 162,
-      "config": "vless://9730eda1-203e-45e6-a965-c370400dff3a@kh81.securenet4u.com:443?encryption=none&security=tls&sni=metfone.com.kh&type=ws&path=%2Fws#kh-v2ray-81"
+      "usage": 56,
+      "onlineUsers": 251,
+      "downMbps": 675,
+      "upMbps": 214,
+      "config": "vless://7a44b4fe-2484-4afd-a754-d427f2eec5c1@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=svpn5june.sksvpn.shop&type=ws#SVPN%205%20%F0%9F%87%B9%F0%9F%87%AD"
     }
   ]
 }
