@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-04T17:44:51.499Z",
+  "updatedAt": "2026-12-04T18:37:16.987Z",
   "servers": [
+    {
+      "id": "server-mx9bs4zu",
+      "name": "PNT 5 🇹🇭",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "free",
+      "config": {
+        "uuid": "eed9ce02-ae06-456a-fd6f-13a5cbd3008b",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "free5june.sksvpn.shop",
+        "sni": "free5june.sksvpn.shop",
+        "fingerprint": "chrome"
+      }
+    },
     {
       "id": "server-mx99vpwb",
       "name": "MKG WS 🇻🇳",
