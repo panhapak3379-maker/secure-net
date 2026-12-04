@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-03T21:46:38.595Z",
+  "updatedAt": "2026-12-04T07:36:31.526Z",
   "servers": [
     {
-      "id": "srv_mx832gw1",
-      "name": "SVPN",
-      "country": "th",
+      "id": "srv_mx8o4t9w",
+      "name": "PNT 5 🇹🇭",
+      "country": "kh",
       "method": "V2ray",
-      "tag": "VIP Ultra",
-      "host": "svpn4june.sksvpn.shop",
-      "sni": "metfone.com.kh",
-      "port": "443",
+      "tag": "Low Ping",
+      "host": "172.64.151.167",
+      "sni": "free5june.sksvpn.shop",
+      "port": "8080",
       "user": "securenet",
       "pass": "123456",
-      "payload": "",
+      "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
       "ovpnCerts": {
         "ca": "",
         "cert": "",
         "key": "",
         "tlsAuth": ""
       },
-      "proxyHost": "172.64.151.167",
+      "proxyHost": "",
       "sslPort": "443",
       "proxyPort": "8080",
       "slowDnsPort": "5300",
@@ -38,59 +38,15 @@
         "proto": "vless",
         "network": "ws",
         "tls": "none",
-        "uuid": "0a5879b0-7cf3-47f4-a04a-d22774605a16",
+        "uuid": "eed9ce02-ae06-456a-fd6f-13a5cbd3008b",
         "path": "/",
-        "sni": "metfone.com.kh"
+        "sni": "free5june.sksvpn.shop"
       },
-      "usage": 25,
-      "onlineUsers": 80,
-      "downMbps": 350,
-      "upMbps": 150,
-      "config": "vless://0a5879b0-7cf3-47f4-a04a-d22774605a16@svpn4june.sksvpn.shop:443?encryption=none&security=none&sni=metfone.com.kh&type=ws&path=%2F#SVPN"
-    },
-    {
-      "id": "srv_mx7yz6wx",
-      "name": "Server Siam",
-      "country": "th",
-      "method": "V2ray",
-      "tag": "VIP Ultra",
-      "host": "kh71.securenet4u.com",
-      "port": "443",
-      "user": "securenet",
-      "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
-      "ovpnCerts": {
-        "ca": "",
-        "cert": "",
-        "key": "",
-        "tlsAuth": ""
-      },
-      "usage": 25,
-      "onlineUsers": 251,
-      "downMbps": 675,
-      "upMbps": 214,
-      "config": "vless://8156f4bb-0879-43eb-ddcc-d94e00621baf@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=svpn4june.sksvpn.shop&type=ws#SVPN%204%20%F0%9F%87%B9%F0%9F%87%AD"
-    },
-    {
-      "id": "srv_mx7xmnwq",
-      "name": "Server Siam",
-      "country": "th",
-      "method": "V2ray",
-      "tag": "VIP Ultra",
-      "host": "kh71.securenet4u.com",
-      "port": "443",
-      "user": "securenet",
-      "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
-      "ovpnCerts": {
-        "ca": "",
-        "cert": "",
-        "key": "",
-        "tlsAuth": ""
-      },
-      "usage": 47,
-      "onlineUsers": 251,
-      "downMbps": 675,
-      "upMbps": 214,
-      "config": "vless://7a44b4fe-2484-4afd-a754-d427f2eec5c1@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=svpn5june.sksvpn.shop&type=ws#SVPN%205%20%F0%9F%87%B9%F0%9F%87%AD"
+      "usage": 27,
+      "onlineUsers": 194,
+      "downMbps": 470,
+      "upMbps": 315,
+      "config": "vless://eed9ce02-ae06-456a-fd6f-13a5cbd3008b@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=free5june.sksvpn.shop&type=ws#PNT%205%20%F0%9F%87%B9%F0%9F%87%AD"
     }
   ]
 }
