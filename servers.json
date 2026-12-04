@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T09:41:30.073Z",
+  "updatedAt": "2026-12-04T09:42:42.682Z",
   "servers": [
     {
-      "id": "srv_mx8sl40a",
-      "name": "kh-v2ray-76",
+      "id": "srv_mx8soo2c",
+      "name": "kh-v2ray-82",
       "country": "kh",
       "method": "V2ray",
-      "tag": "Turbo Core",
-      "host": "kh76.securenet4u.com",
+      "tag": "Streaming 4K",
+      "host": "kh82.securenet4u.com",
       "sni": "metfone.com.kh",
       "port": "443",
       "user": "securenet",
@@ -38,11 +38,11 @@
         "proto": "vless",
         "network": "ws",
         "tls": "tls",
-        "uuid": "ae2592ff-7baa-4ad9-89c6-17727aa62ba9",
+        "uuid": "78242a41-6170-426a-b7f5-6950ea6cdc4f",
         "path": "/ws",
         "sni": "metfone.com.kh"
       },
-      "usage": 58,
+      "usage": 50,
       "onlineUsers": 80,
       "downMbps": 350,
       "upMbps": 150,
