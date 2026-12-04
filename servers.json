@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-04T17:42:25.884Z",
+  "updatedAt": "2026-12-04T17:43:40.366Z",
   "servers": [
+    {
+      "id": "server-mx99vpwb",
+      "name": "MKG WS 🇻🇳",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 2095,
+      "tier": "free",
+      "config": {
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "vn.khmer.qzz.io",
+        "sni": "lucky.mytel.click",
+        "fingerprint": "chrome"
+      }
+    },
     {
       "id": "server-mx99u3fh",
       "name": "PNT 6 🇹🇭",
