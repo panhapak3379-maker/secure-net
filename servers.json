@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:52:59.202Z",
+  "updatedAt": "2026-12-04T09:54:03.870Z",
   "servers": [
     {
       "id": "srv_mx8soo2c",
@@ -42,11 +42,11 @@
         "path": "/ws",
         "sni": "metfone.com.kh"
       },
-      "usage": 35,
+      "usage": 31,
       "onlineUsers": 80,
       "downMbps": 350,
       "upMbps": 150,
-      "config": "vless://3a4d9e9b-f10a-4ecd-9e1d-15b267187192@172.64.151.167:443?path=%2Fwater%2Fv1&security=tls&encryption=none&insecure=0&host=watermelon.mytel.click&fp=chrome&type=ws&allowInsecure=0&sni=watermelon.mytel.click#SG_CO-MKK_4%20%F0%9F%87%B8%F0%9F%87%AC"
+      "config": "vless://ede2cbc2-6e8a-4b51-8099-e13253ac6b1a@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=free8june.sksvpn.shop&type=ws#PNT%208%20%F0%9F%87%B9%F0%9F%87%AD"
     }
   ]
 }
