@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-04T08:04:29.238Z",
+  "updatedAt": "2026-12-04T08:08:17.695Z",
   "servers": [
     {
-      "id": "srv_mx8p30ny",
+      "id": "srv_mx8pbcg9",
       "name": "SVPN 4 🇹🇭",
       "country": "kh",
       "method": "V2ray",
       "tag": "Low Ping",
       "host": "172.64.151.167",
       "sni": "svpn4june.sksvpn.shop",
-      "port": "8080",
+      "port": "443",
       "user": "securenet",
       "pass": "123456",
       "payload": "GET wss://[sni]/ HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf][crlf]",
@@ -42,11 +42,11 @@
         "path": "/",
         "sni": "svpn4june.sksvpn.shop"
       },
-      "usage": 23,
+      "usage": 22,
       "onlineUsers": 229,
       "downMbps": 552,
       "upMbps": 293,
-      "config": "vless://8156f4bb-0879-43eb-ddcc-d94e00621baf@172.64.151.167:8080?path=%2F&security=none&encryption=none&host=svpn4june.sksvpn.shop&type=ws#SVPN%204%20%F0%9F%87%B9%F0%9F%87%AD"
+      "config": "vless://a2226ea0-55ff-4ace-ad47-6348bc5663f6@172.64.151.167:443?path=%2Fvless_juan&security=tls&encryption=none&insecure=0&host=mike2.smartssh.org&fp=chrome&type=ws&allowInsecure=0&sni=mike2.smartssh.org#mike2.smartssh.org%20%F0%9F%87%B8%F0%9F%87%AC"
     },
     {
       "id": "srv_mx8o4t9w",
