@@ -1,41 +1,22 @@
 {
-  "updatedAt": "2026-12-04T17:39:03.543Z",
+  "updatedAt": "2026-12-04T17:42:25.884Z",
   "servers": [
     {
-      "id": "server-mx98lrhg",
-      "name": "PNT 16 🇹🇭",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "id": "server-mx99u3fh",
+      "name": "PNT 6 🇹🇭",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 8080,
-      "tier": "premium",
+      "tier": "free",
       "config": {
-        "uuid": "34f6aab1-2ae9-4957-9066-dd71b2eadc73",
+        "uuid": "fcd58b76-f333-4888-ba68-9d3c623ec7e0",
         "security": "none",
         "network": "ws",
         "path": "/",
-        "host": "free16june.sksvpn.shop",
-        "sni": "free16june.sksvpn.shop",
-        "fingerprint": "chrome"
-      }
-    },
-    {
-      "id": "server-mx98gngp",
-      "name": "SVPN 5 🇹🇭",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "premium",
-      "config": {
-        "uuid": "7a44b4fe-2484-4afd-a754-d427f2eec5c1",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "svpn5june.sksvpn.shop",
-        "sni": "svpn5june.sksvpn.shop",
+        "host": "free6june.sksvpn.shop",
+        "sni": "free6june.sksvpn.shop",
         "fingerprint": "chrome"
       }
     }
