@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:43:40.366Z",
+  "updatedAt": "2026-12-04T17:44:51.499Z",
   "servers": [
     {
       "id": "server-mx99vpwb",
@@ -17,25 +17,6 @@
         "path": "/",
         "host": "vn.khmer.qzz.io",
         "sni": "lucky.mytel.click",
-        "fingerprint": "chrome"
-      }
-    },
-    {
-      "id": "server-mx99u3fh",
-      "name": "PNT 6 🇹🇭",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "free",
-      "config": {
-        "uuid": "fcd58b76-f333-4888-ba68-9d3c623ec7e0",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "free6june.sksvpn.shop",
-        "sni": "free6june.sksvpn.shop",
         "fingerprint": "chrome"
       }
     }
