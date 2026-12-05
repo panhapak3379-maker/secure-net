@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-05T16:23:38.056Z",
+  "updatedAt": "2026-12-05T16:31:34.512Z",
   "servers": [
+    {
+      "id": "server-mxamqr4x",
+      "name": "Under Testing Metfone US",
+      "country": "United States 🇺🇸",
+      "country_code": "US",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "bf3aaa1d-bddc-4442-81d8-0f533dba59c1",
+        "security": "tls",
+        "network": "ws",
+        "path": "/mkk/v1",
+        "host": "us-route.mkkbypass.bond",
+        "sni": "us-route.mkkbypass.bond",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxamgcz2",
       "name": "Under Testing Metfone Kh",
