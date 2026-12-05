@@ -1,34 +1,33 @@
 {
-  "updatedAt": "2026-12-05T19:15:40.631Z",
+  "updatedAt": "2026-12-05T19:22:59.547Z",
   "servers": [
     {
-      "id": "server-mxamgcz2",
-      "name": "Under Testing Metfone Kh",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "premium",
-      "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
-        "sni": "kh.khmer.qzz.io",
-        "fingerprint": "chrome",
-        "mode": "auto",
-        "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxahkn0k",
-      "name": "Under Testing Cellcard",
+      "id": "server-mxasv8ul",
+      "name": "Under Testing Cellcard SG",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
       "address": "104.18.1.51",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike2.smartssh.org",
+        "sni": "mike2.smartssh.org",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
+    {
+      "id": "server-mxastuh7",
+      "name": "Under Testing Metfone SG",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
       "port": 443,
       "tier": "premium",
       "config": {
