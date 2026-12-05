@@ -1,22 +1,42 @@
 {
-  "updatedAt": "2026-12-05T08:47:26.066Z",
+  "updatedAt": "2026-12-05T08:57:17.243Z",
   "servers": [
     {
-      "id": "server-mxa63v11",
-      "name": "SG_CO-MKK_4 🇸🇬",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "id": "server-mxa6ik45",
+      "name": "Metfone Server VIP",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
+        "uuid": "51979aa3-8634-4f94-b042-5d0e8a1d8455",
         "security": "tls",
         "network": "ws",
-        "path": "/water/v1",
-        "host": "watermelon.mytel.click",
-        "sni": "watermelon.mytel.click",
+        "path": "/luck/v1",
+        "host": "lucky.mytel.click",
+        "sni": "lucky.mytel.click",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
+    {
+      "id": "server-mxa6hu3b",
+      "name": "Cellcard Server VIP",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "51979aa3-8634-4f94-b042-5d0e8a1d8455",
+        "security": "tls",
+        "network": "ws",
+        "path": "/luck/v1",
+        "host": "lucky.mytel.click",
+        "sni": "lucky.mytel.click",
         "fingerprint": "chrome",
         "allowInsecure": false
       }
