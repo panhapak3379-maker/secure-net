@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-05T17:37:29.327Z",
+  "updatedAt": "2026-12-05T18:28:37.779Z",
   "servers": [
+    {
+      "id": "server-mxaqxdyv",
+      "name": "VIP SNIPER 2",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike2.smartssh.org",
+        "sni": "mike2.smartssh.org",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxap3lbv",
       "name": "ID CLOUD HOST",
