@@ -1,4 +1,44 @@
 {
-  "updatedAt": "2026-12-05T08:44:11.624Z",
-  "servers": []
+  "updatedAt": "2026-12-05T08:46:16.096Z",
+  "servers": [
+    {
+      "id": "server-mxa63v11",
+      "name": "SG_CO-MKK_4 🇸🇬",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
+        "security": "tls",
+        "network": "ws",
+        "path": "/water/v1",
+        "host": "watermelon.mytel.click",
+        "sni": "watermelon.mytel.click",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
+    {
+      "id": "server-mxa61ua3",
+      "name": "SVPN 10 🇹🇭",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "premium",
+      "config": {
+        "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "free10june.sksvpn.shop",
+        "sni": "free10june.sksvpn.shop",
+        "fingerprint": "chrome"
+      }
+    }
+  ]
 }
