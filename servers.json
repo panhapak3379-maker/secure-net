@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:17:43.340Z",
+  "updatedAt": "2026-12-05T09:21:04.639Z",
   "servers": [
     {
       "id": "server-mxa6ik45",
@@ -8,16 +8,19 @@
       "country_code": "KH",
       "protocol": "vless",
       "address": "172.64.151.167",
-      "port": 2095,
+      "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "none",
-        "network": "ws",
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "xhttp",
         "path": "/",
-        "host": "kh.khmer.qzz.io",
-        "sni": "kh.khmer.qzz.io",
-        "fingerprint": "chrome"
+        "host": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "fingerprint": "chrome",
+        "mode": "packet-up",
+        "alpn": "h2",
+        "allowInsecure": false
       }
     },
     {
