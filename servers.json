@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:46:16.096Z",
+  "updatedAt": "2026-12-05T08:47:26.066Z",
   "servers": [
     {
       "id": "server-mxa63v11",
@@ -19,25 +19,6 @@
         "sni": "watermelon.mytel.click",
         "fingerprint": "chrome",
         "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxa61ua3",
-      "name": "SVPN 10 🇹🇭",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "premium",
-      "config": {
-        "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "free10june.sksvpn.shop",
-        "sni": "free10june.sksvpn.shop",
-        "fingerprint": "chrome"
       }
     }
   ]
