@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-05T19:22:59.547Z",
+  "updatedAt": "2026-12-05T19:53:29.328Z",
   "servers": [
+    {
+      "id": "server-mxatygx0",
+      "name": "Testing...... Metfone Kh",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "kh.khmer.qzz.io",
+        "sni": "kh.khmer.qzz.io",
+        "fingerprint": "chrome",
+        "mode": "auto",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxasv8ul",
       "name": "Under Testing Cellcard SG",
