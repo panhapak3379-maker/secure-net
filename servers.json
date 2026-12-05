@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-05T19:57:07.718Z",
+  "updatedAt": "2026-12-05T19:58:11.995Z",
   "servers": [
+    {
+      "id": "server-mxau4knf",
+      "name": "Under Testing Metfone TH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "config": {
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "indo.khmer.qzz.io",
+        "sni": "indo.khmer.qzz.io",
+        "fingerprint": "chrome",
+        "mode": "auto",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxau35rw",
       "name": "Under Testing Metfone VN",
