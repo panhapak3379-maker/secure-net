@@ -1,25 +1,23 @@
 {
-  "updatedAt": "2026-12-05T09:22:06.572Z",
+  "updatedAt": "2026-12-05T09:46:06.392Z",
   "servers": [
     {
       "id": "server-mxa6ik45",
       "name": "Metfone Server VIP",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
       "tier": "premium",
       "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
         "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
-        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "sni": "mike1.smartssh.org",
         "fingerprint": "chrome",
-        "mode": "packet-up",
-        "alpn": "h2",
         "allowInsecure": false
       }
     },
