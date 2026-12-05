@@ -1,43 +1,4 @@
 {
-  "updatedAt": "2026-12-04T18:37:16.987Z",
-  "servers": [
-    {
-      "id": "server-mx9bs4zu",
-      "name": "PNT 5 🇹🇭",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "free",
-      "config": {
-        "uuid": "eed9ce02-ae06-456a-fd6f-13a5cbd3008b",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "free5june.sksvpn.shop",
-        "sni": "free5june.sksvpn.shop",
-        "fingerprint": "chrome"
-      }
-    },
-    {
-      "id": "server-mx99vpwb",
-      "name": "MKG WS 🇻🇳",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 2095,
-      "tier": "free",
-      "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "vn.khmer.qzz.io",
-        "sni": "lucky.mytel.click",
-        "fingerprint": "chrome"
-      }
-    }
-  ]
+  "updatedAt": "2026-12-05T08:44:11.624Z",
+  "servers": []
 }
