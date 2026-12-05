@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-05T18:28:37.779Z",
+  "updatedAt": "2026-12-05T18:43:08.896Z",
   "servers": [
+    {
+      "id": "server-mxarfv0x",
+      "name": "PNT 16 🇹🇭",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "premium",
+      "config": {
+        "uuid": "34f6aab1-2ae9-4957-9066-dd71b2eadc73",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "free16june.sksvpn.shop",
+        "sni": "free16june.sksvpn.shop",
+        "fingerprint": "chrome"
+      }
+    },
     {
       "id": "server-mxaqxdyv",
       "name": "VIP SNIPER 2",
