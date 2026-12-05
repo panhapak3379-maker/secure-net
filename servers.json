@@ -1,25 +1,6 @@
 {
-  "updatedAt": "2026-12-05T14:40:59.171Z",
+  "updatedAt": "2026-12-05T14:42:03.041Z",
   "servers": [
-    {
-      "id": "server-mxaiobme",
-      "name": "SVPN 19 🇹🇭",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 8080,
-      "tier": "premium",
-      "config": {
-        "uuid": "66e6c14c-dad0-43d1-f606-5bc4e19437ae",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "svpn19june.sksvpn.shop",
-        "sni": "svpn19june.sksvpn.shop",
-        "fingerprint": "chrome"
-      }
-    },
     {
       "id": "server-mxahkn0k",
       "name": "Under Testing Cellcard",
