@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-06T17:23:27.671Z",
+  "updatedAt": "2026-12-06T17:24:30.411Z",
   "servers": [
     {
-      "id": "server-mxc419nr",
+      "id": "server-mxc42ro6",
       "name": "Thailand 🇹🇭 - SSH",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-Direct",
       "address": "172.64.151.167",
-      "port": 8080,
+      "port": 2086,
       "tier": "free",
       "config": {
         "host": "thfree3.pphdevgoodvpn.shop",
