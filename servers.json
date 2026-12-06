@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T14:37:46.560Z",
+  "updatedAt": "2026-12-06T15:43:33.729Z",
   "servers": [
+    {
+      "id": "server-mxc0gyke",
+      "name": "mike3.smartssh.org 🇸🇬",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "vip",
+      "config": {
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
+        "sni": "",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxby3znk",
       "name": "SVPN 3 🇹🇭",
