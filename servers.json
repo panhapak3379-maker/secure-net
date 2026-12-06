@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T19:32:42.639Z",
+  "updatedAt": "2026-12-06T19:57:47.029Z",
   "servers": [
     {
-      "id": "server-mxc8kwdi",
-      "name": "Thailand 🇹🇭 - SSH",
+      "id": "server-mxc9jt7d",
+      "name": "SSH 9TAIL",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "172.64.151.167",
       "port": 80,
       "tier": "free",
@@ -15,10 +15,9 @@
         "host": "readyidc-2.misternut.uk",
         "username": "ssh-user-1",
         "password": "XfteSlJg0qceLMa9UJRJMPQGxA5wDP",
-        "payload": "GET / HTTP/1.1[crlf]Host:[crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "payload": "GET / HTTP/1.1[crlf]Host:[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "google"
-      },
-      "description": "Free"
+      }
     },
     {
       "id": "server-mxc8knhc",
@@ -26,7 +25,7 @@
       "country": "Cambodia 🇰🇭",
       "country_code": "KH",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "172.64.151.167",
       "port": 80,
       "tier": "free",
@@ -34,10 +33,9 @@
         "host": "readyidc-2.misternut.uk",
         "username": "ssh-user-1",
         "password": "XfteSlJg0qceLMa9UJRJMPQGxA5wDP",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "payload": "GET / HTTP/1.1[crlf]Host:[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "google"
-      },
-      "description": "Free"
+      }
     },
     {
       "id": "server-mxc7fl9k",
