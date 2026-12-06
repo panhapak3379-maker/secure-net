@@ -1,23 +1,25 @@
 {
-  "updatedAt": "2026-12-06T15:43:33.729Z",
+  "updatedAt": "2026-12-06T16:10:29.666Z",
   "servers": [
     {
-      "id": "server-mxc0gyke",
-      "name": "mike3.smartssh.org 🇸🇬",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "id": "server-mxc1fknk",
+      "name": "CAM XHTTP",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
       "tier": "vip",
       "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
         "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
+        "network": "xhttp",
+        "path": "/",
+        "host": "172.64.151.167",
         "sni": "",
         "fingerprint": "chrome",
+        "mode": "packet-up",
+        "alpn": "h2",
         "allowInsecure": false
       }
     },
