@@ -1,22 +1,39 @@
 {
-  "updatedAt": "2026-12-06T16:10:29.666Z",
+  "updatedAt": "2026-12-06T17:23:27.671Z",
   "servers": [
     {
-      "id": "server-mxc1fknk",
+      "id": "server-mxc419nr",
+      "name": "Thailand 🇹🇭 - SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-Direct",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "free",
+      "config": {
+        "host": "thfree3.pphdevgoodvpn.shop",
+        "username": "pphfree",
+        "password": "pphfree",
+        "payload": "GET / HTTP/1.1[crlf]Host: [crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      }
+    },
+    {
+      "id": "server-mxc3yley",
       "name": "CAM XHTTP",
       "country": "Cambodia 🇰🇭",
       "country_code": "KH",
       "protocol": "vless",
       "address": "172.64.151.167",
-      "port": 443,
-      "tier": "vip",
+      "port": 8080,
+      "tier": "free",
       "config": {
         "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
         "security": "tls",
         "network": "xhttp",
         "path": "/",
         "host": "172.64.151.167",
-        "sni": "",
         "fingerprint": "chrome",
         "mode": "packet-up",
         "alpn": "h2",
