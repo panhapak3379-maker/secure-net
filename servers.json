@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:15:19.392Z",
+  "updatedAt": "2026-12-06T18:17:18.818Z",
   "servers": [
     {
       "id": "server-mxc5vkv2",
@@ -16,7 +16,7 @@
         "username": "pphfree",
         "password": "pphfree",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
+        "dns": "cloudflare"
       },
       "description": "លេងដោយសប្បាយ 🔓"
     },
