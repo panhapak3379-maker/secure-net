@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-06T18:28:24.683Z",
+  "updatedAt": "2026-12-06T18:41:52.574Z",
   "servers": [
+    {
+      "id": "server-mxc6u8ks",
+      "name": "CELLCARD",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "free",
+      "config": {
+        "uuid": "30831511-cb17-45a8-8e26-26e00deb12e8",
+        "security": "tls",
+        "network": "ws",
+        "path": "/Mkk/v1",
+        "host": "app.mkk-timecity.site",
+        "fingerprint": "chrome",
+        "dns": "cloudflare",
+        "sni": "app.mkk-timecity.site",
+        "allowInsecure": false
+      },
+      "description": "លេងដោយសប្បាយ 🔓"
+    },
+    {
+      "id": "server-mxc6ttv8",
+      "name": "Server Free",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "free",
+      "config": {
+        "uuid": "30831511-cb17-45a8-8e26-26e00deb12e8",
+        "security": "tls",
+        "network": "ws",
+        "path": "/Mkk/v1",
+        "host": "app.mkk-timecity.site",
+        "fingerprint": "chrome",
+        "dns": "cloudflare",
+        "sni": "app.mkk-timecity.site",
+        "allowInsecure": false
+      },
+      "description": "លេងដោយសប្បាយ 🔓"
+    },
     {
       "id": "server-mxc6bgzy",
       "name": "OVPN",
