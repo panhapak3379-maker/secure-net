@@ -1,24 +1,22 @@
 {
-  "updatedAt": "2026-12-06T17:47:03.514Z",
+  "updatedAt": "2026-12-06T17:59:45.509Z",
   "servers": [
     {
-      "id": "server-mxc4tnca",
-      "name": "mike3.smartssh.org 🇸🇬",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "vip",
+      "id": "server-mxc5bk8b",
+      "name": "PPH SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-Direct",
+      "address": "104.18.1.51",
+      "port": 2086,
+      "tier": "free",
       "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike3.smartssh.org",
-        "allowInsecure": false
+        "host": "thfree3.pphdevgoodvpn.shop",
+        "username": "pphfree",
+        "password": "pphfree",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "custom"
       }
     },
     {
