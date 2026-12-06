@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T18:52:47.245Z",
+  "updatedAt": "2026-12-06T18:58:30.950Z",
   "servers": [
+    {
+      "id": "server-mxc7fl9k",
+      "name": "Metfone Free 🔴",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "masha-vps.duckdns.org",
+      "port": 8080,
+      "tier": "premium",
+      "config": {
+        "uuid": "ce63d90b-d808-42d8-b343-35e1bfff3517",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "svpn1june.sksvpn.shop",
+        "fingerprint": "chrome",
+        "dns": "google"
+      },
+      "description": "Undertesting"
+    },
     {
       "id": "server-mxc786sw",
       "name": "OVPN METFONE",
