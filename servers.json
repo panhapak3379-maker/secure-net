@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-06T20:27:03.289Z",
+  "updatedAt": "2026-12-06T20:28:36.553Z",
   "servers": [
     {
-      "id": "server-mxc9o23r",
-      "name": "OVPN",
+      "id": "server-mxcanh4i",
+      "name": "OVPN 1",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ovpn",
