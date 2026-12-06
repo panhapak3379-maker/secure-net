@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T17:28:22.581Z",
+  "updatedAt": "2026-12-06T17:30:52.059Z",
   "servers": [
     {
-      "id": "server-mxc47pff",
+      "id": "server-mxc4acd6",
       "name": "Testing",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
@@ -16,25 +16,7 @@
         "username": "pphfree",
         "password": "pphfree",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      }
-    },
-    {
-      "id": "server-mxc44ss8",
-      "name": "Thailand 🇹🇭 - SSH",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ssh",
-      "method": "SSH-Direct",
-      "address": "172.64.151.167",
-      "port": 2086,
-      "tier": "vip",
-      "config": {
-        "host": "thfree3.pphdevgoodvpn.shop",
-        "username": "pphfree",
-        "password": "pphfree",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "dns": "custom"
       }
     },
     {
