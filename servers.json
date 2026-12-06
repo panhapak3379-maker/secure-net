@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-06T17:32:19.438Z",
+  "updatedAt": "2026-12-06T17:43:43.839Z",
   "servers": [
+    {
+      "id": "server-mxc4qvl1",
+      "name": "CAM XHTTP",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "vip",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "172.64.151.167",
+        "fingerprint": "chrome",
+        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "mode": "packet-up",
+        "alpn": "h2",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxc4csxt",
       "name": "Testing",
@@ -17,27 +39,6 @@
         "password": "pphfree",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "custom"
-      }
-    },
-    {
-      "id": "server-mxc3yley",
-      "name": "CAM XHTTP",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "free",
-      "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
-        "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "172.64.151.167",
-        "fingerprint": "chrome",
-        "mode": "packet-up",
-        "alpn": "h2",
-        "allowInsecure": false
       }
     },
     {
