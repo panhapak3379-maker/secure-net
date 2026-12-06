@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:17:18.818Z",
+  "updatedAt": "2026-12-06T18:23:19.072Z",
   "servers": [
     {
       "id": "server-mxc5vkv2",
@@ -9,14 +9,14 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 2086,
+      "port": 80,
       "tier": "free",
       "config": {
-        "host": "thfree3.pphdevgoodvpn.shop",
-        "username": "pphfree",
-        "password": "pphfree",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "cloudflare"
+        "host": "readyidc-2.misternut.uk",
+        "username": "ssh-user-1",
+        "password": "XfteSlJg0qceLMa9UJRJMPQGxA5wDP",
+        "payload": "GET / HTTP/1.1[crlf]Host:[host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
       },
       "description": "លេងដោយសប្បាយ 🔓"
     },
