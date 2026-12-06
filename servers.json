@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T17:59:45.509Z",
+  "updatedAt": "2026-12-06T18:15:19.392Z",
   "servers": [
     {
-      "id": "server-mxc5bk8b",
-      "name": "PPH SSH",
+      "id": "server-mxc5vkv2",
+      "name": "SSH FREE",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ssh",
-      "method": "SSH-Direct",
-      "address": "104.18.1.51",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
       "port": 2086,
       "tier": "free",
       "config": {
@@ -16,8 +16,9 @@
         "username": "pphfree",
         "password": "pphfree",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "custom"
-      }
+        "dns": "google"
+      },
+      "description": "លេងដោយសប្បាយ 🔓"
     },
     {
       "id": "server-mxc4qvl1",
@@ -39,24 +40,6 @@
         "mode": "packet-up",
         "alpn": "h2",
         "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxc4csxt",
-      "name": "Testing",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ssh",
-      "method": "SSH-Direct",
-      "address": "172.64.151.167",
-      "port": 2086,
-      "tier": "vip",
-      "config": {
-        "host": "thfree3.pphdevgoodvpn.shop",
-        "username": "pphfree",
-        "password": "pphfree",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "custom"
       }
     },
     {
