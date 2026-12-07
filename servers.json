@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:18:17.876Z",
+  "updatedAt": "2026-12-07T15:19:34.632Z",
   "servers": [
     {
       "id": "server-mxdezh80",
@@ -19,7 +19,7 @@
         "fingerprint": "chrome"
       },
       "description": "Undertesting",
-      "network": "metfone"
+      "network": "cellcard"
     },
     {
       "id": "server-mxdezh80",
