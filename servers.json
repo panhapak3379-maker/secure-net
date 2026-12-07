@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T09:27:26.359Z",
+  "updatedAt": "2026-12-07T09:29:07.076Z",
   "servers": [
     {
       "id": "server-mxd2gzf1",
@@ -8,7 +8,7 @@
       "country_code": "KH",
       "protocol": "vless",
       "address": "172.64.151.167",
-      "port": 1194,
+      "port": 443,
       "tier": "free",
       "config": {
         "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
