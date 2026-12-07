@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:51:51.526Z",
+  "updatedAt": "2026-12-07T07:56:46.462Z",
   "servers": [
     {
       "id": "server-mxcz1quz",
@@ -9,7 +9,7 @@
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 8080,
-      "tier": "free",
+      "tier": "premium",
       "config": {
         "uuid": "7a44b4fe-2484-4afd-a754-d427f2eec5c1",
         "security": "none",
