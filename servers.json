@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T12:03:33.422Z",
+  "updatedAt": "2026-12-07T12:04:41.588Z",
   "servers": [
+    {
+      "id": "server-mxd82f7g",
+      "name": "SERVER CELLCARD 01",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8080,
+      "tier": "free",
+      "config": {
+        "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.ready-space-10-new.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxd81urn",
       "name": "SERVER METFONE 01",
