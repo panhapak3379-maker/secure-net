@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-07T15:19:34.632Z",
+  "updatedAt": "2026-12-07T15:22:20.836Z",
   "servers": [
+    {
+      "id": "server-mxdf5eal",
+      "name": "CELLCARD SERVER VIP 1",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "vip",
+      "config": {
+        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
+        "security": "tls",
+        "network": "ws",
+        "path": "/water/v1",
+        "host": "watermelon.mytel.click",
+        "fingerprint": "chrome",
+        "sni": "watermelon.mytel.click",
+        "allowInsecure": false
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxdezh80",
       "name": "CELLCARD SERVER FREE 1",
