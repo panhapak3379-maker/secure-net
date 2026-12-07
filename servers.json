@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:46:38.016Z",
+  "updatedAt": "2026-12-07T18:53:53.743Z",
   "servers": [
     {
       "id": "server-mxdmg863",
@@ -9,7 +9,7 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 2086,
+      "port": 80,
       "tier": "free",
       "config": {
         "host": "kh2.vpnjz.com",
