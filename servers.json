@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-07T08:14:19.523Z",
+  "updatedAt": "2026-12-07T09:27:26.359Z",
   "servers": [
+    {
+      "id": "server-mxd2gzf1",
+      "name": "V2Ray KH",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 1194,
+      "tier": "free",
+      "config": {
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "kh.khmer.qzz.io",
+        "fingerprint": "chrome",
+        "mode": "auto",
+        "allowInsecure": false
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxczv20g",
       "name": "OVPN",
