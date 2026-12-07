@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-07T15:26:06.305Z",
+  "updatedAt": "2026-12-07T17:41:44.361Z",
   "servers": [
+    {
+      "id": "server-mxdk4pyt",
+      "name": "METFONE SERVER FREE 2",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "172.64.151.167",
+        "fingerprint": "chrome",
+        "sni": "vnanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "mode": "packet-up",
+        "alpn": "h2",
+        "allowInsecure": false
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxdf5eal",
       "name": "METFONE SERVER VIP 1",
