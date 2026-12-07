@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:54:32.426Z",
+  "updatedAt": "2026-12-07T06:58:32.014Z",
   "servers": [
     {
       "id": "server-mxcwzy90",
@@ -28,7 +28,7 @@
       "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "104.18.1.51",
+      "address": "172.64.151.167",
       "port": 8880,
       "tier": "free",
       "config": {
