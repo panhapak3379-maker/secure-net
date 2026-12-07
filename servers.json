@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-07T04:14:56.897Z",
+  "updatedAt": "2026-12-07T04:24:40.389Z",
   "servers": [
+    {
+      "id": "server-mxcrnfzq",
+      "name": "OVPN · jkfree3.knlvpn.com",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ovpn",
+      "method": "OVPN-TCP",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "free",
+      "config": {
+        "host": "jkfree3.knlvpn.com",
+        "remote": "jkfree3.knlvpn.com",
+        "remotePort": 1194,
+        "remoteHostPort": "jkfree3.knlvpn.com:1194",
+        "remoteProxy": "172.64.151.167:80",
+        "customOptions": false,
+        "payload": "GET / HTTP/1.1[crlf]Host:[host][crlf]Connection: upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "username": "aung",
+        "password": "1111",
+        "dns": "default",
+        "globalOptions": "client\ndev tun\nproto tcp-client\nresolv-retry infinite\nnobind\npersist-key\npersist-tun",
+        "ovpn": "client\ndev tun\nproto tcp-client\nremote jkfree3.knlvpn.com 1194\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\nhttp-proxy 172.64.151.167 80\nauth-user-pass"
+      },
+      "description": "Undertesting"
+    },
     {
       "id": "server-mxcrataw",
       "name": "Thailand 🇹🇭 - SSH",
