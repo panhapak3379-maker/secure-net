@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-06T20:30:33.221Z",
+  "updatedAt": "2026-12-07T04:14:56.897Z",
   "servers": [
+    {
+      "id": "server-mxcrataw",
+      "name": "Thailand 🇹🇭 - SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 2086,
+      "tier": "free",
+      "config": {
+        "host": "thfree3.pphdevgoodvpn.shop",
+        "username": "pphfree",
+        "password": "pphfree",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
+      },
+      "description": "Undertesting"
+    },
     {
       "id": "server-mxcanh4i",
       "name": "OVPN 1",
