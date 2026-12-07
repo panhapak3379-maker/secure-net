@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:12:14.469Z",
+  "updatedAt": "2026-12-07T13:55:29.259Z",
   "servers": [
     {
       "id": "server-mxd82f7g",
@@ -24,21 +24,22 @@
     {
       "id": "server-mxd81urn",
       "name": "SERVER METFONE 01",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
+      "country": "Japan 🇯🇵",
+      "country_code": "JP",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.ready-space-10-new.noninternet.win",
+        "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.jp01-new.noninternet.win",
         "username": "single",
         "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
       },
       "description": "Undertesting",
-      "network": "metfone"
+      "network": "cellcard"
     },
     {
       "id": "server-mxd6m9tv",
