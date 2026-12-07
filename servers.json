@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T13:55:29.259Z",
+  "updatedAt": "2026-12-07T14:07:20.242Z",
   "servers": [
+    {
+      "id": "server-mxdch1ww",
+      "name": "CELLCARD 9TAIL",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "rd-s-1.misternut.uk",
+        "username": "ssh-user-111",
+        "password": "5ZaSzhoHCJBv0532N6bQ6JGg1mSKpr9WUr6ZjCFfrje5E8HRn6KM7WrWz4hmPi20",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxd82f7g",
       "name": "SERVER CELLCARD 01",
