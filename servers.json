@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-07T10:18:07.877Z",
+  "updatedAt": "2026-12-07T10:52:19.552Z",
   "servers": [
+    {
+      "id": "server-mxcyyvvp",
+      "name": "SSH Server Fast",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike2.smartssh.org",
+        "fingerprint": "chrome",
+        "allowInsecure": false
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxd49nii",
       "name": "V2Ray SG",
