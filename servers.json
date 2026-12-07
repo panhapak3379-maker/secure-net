@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:10:50.146Z",
+  "updatedAt": "2026-12-07T13:12:14.469Z",
   "servers": [
     {
       "id": "server-mxd82f7g",
@@ -29,14 +29,13 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 8080,
+      "port": 8880,
       "tier": "free",
       "config": {
         "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.ready-space-10-new.noninternet.win",
         "username": "single",
         "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
       },
       "description": "Undertesting",
       "network": "metfone"
@@ -77,68 +76,6 @@
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxcyyvvp",
-      "name": "SSH Server Fast",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.ready-space-10-new.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxd49nii",
-      "name": "V2Ray SG",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "config": {
-        "uuid": "f906a918-ce6e-4593-a9be-1d4e39ded7a6",
-        "security": "tls",
-        "network": "ws",
-        "path": "/MKK/v1",
-        "host": "mkkhyper2026.citymart-myanmar.asia",
-        "fingerprint": "chrome",
-        "allowInsecure": false
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxd2gzf1",
-      "name": "V2Ray",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "config": {
-        "uuid": "f906a918-ce6e-4593-a9be-1d4e39ded7a6",
-        "security": "tls",
-        "network": "ws",
-        "path": "/MKK/v1",
-        "host": "mkkhyper2026.citymart-myanmar.asia",
-        "fingerprint": "chrome",
-        "allowInsecure": false
       },
       "description": "Undertesting",
       "network": "metfone"
@@ -190,28 +127,6 @@
       },
       "description": "Undertesting",
       "network": "metfone"
-    },
-    {
-      "id": "server-mxcyyvvp",
-      "name": "Cellcard Server Fast",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "free",
-      "config": {
-        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike2.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike2.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
     },
     {
       "id": "server-mxcy9ole",
