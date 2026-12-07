@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T06:09:37.624Z",
+  "updatedAt": "2026-12-07T06:54:32.426Z",
   "servers": [
+    {
+      "id": "server-mxcwzy90",
+      "name": "Singapore 🇸🇬 - SSH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "www.opensignal.com.sgctb2.asw315h.uk",
+        "username": "a123",
+        "password": "123123",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxcve2lv",
       "name": "Thailand 🇹🇭 - SSH",
@@ -8,18 +28,18 @@
       "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 2086,
+      "address": "104.18.1.51",
+      "port": 8880,
       "tier": "free",
       "config": {
-        "host": "thfree3.pphdevgoodvpn.shop",
-        "username": "pphfree",
-        "password": "pphfree",
+        "host": "www.opensignal.com.sgctb2.asw315h.uk",
+        "username": "a123",
+        "password": "123123",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
+        "dns": "default"
       },
-      "description": "Undertesting",
-      "network": "metfone"
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
     }
   ]
 }
