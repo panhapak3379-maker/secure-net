@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T18:43:11.319Z",
+  "updatedAt": "2026-12-07T18:46:38.016Z",
   "servers": [
+    {
+      "id": "server-mxdmg863",
+      "name": "METFONE SSH",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 2086,
+      "tier": "free",
+      "config": {
+        "host": "kh2.vpnjz.com",
+        "username": "Kh2-vpnjantit.com",
+        "password": "123456",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxdmbsqk",
       "name": "METFONE SERVER FREE 3",
