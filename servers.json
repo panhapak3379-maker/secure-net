@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-07T06:58:32.014Z",
+  "updatedAt": "2026-12-07T07:25:08.082Z",
   "servers": [
     {
-      "id": "server-mxcwzy90",
-      "name": "Singapore 🇸🇬 - SSH",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "id": "server-mxcy3md8",
+      "name": "Thailand 🇹🇭 - SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "104.18.1.51",
+      "address": "172.64.151.167",
       "port": 8880,
       "tier": "free",
       "config": {
@@ -18,17 +18,17 @@
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
       },
-      "description": "Undertesting 🔧",
-      "network": "cellcard"
+      "description": "Undertesting",
+      "network": "metfone"
     },
     {
-      "id": "server-mxcve2lv",
-      "name": "Thailand 🇹🇭 - SSH",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
+      "id": "server-mxcwzy90",
+      "name": "Singapore 🇸🇬 - SSH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 8880,
       "tier": "free",
       "config": {
