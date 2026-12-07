@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T07:56:46.462Z",
+  "updatedAt": "2026-12-07T07:59:59.774Z",
   "servers": [
+    {
+      "id": "server-mxczcn06",
+      "name": "SERVER VIP",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "vip",
+      "config": {
+        "uuid": "9748933e-ea41-4ba1-902f-20ea70cad749",
+        "security": "none",
+        "network": "ws",
+        "path": "/ray",
+        "host": "lb-v2ray.misternut.uk",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxcz1quz",
       "name": "Metfone Server Fast",
