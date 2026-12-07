@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-07T14:11:56.591Z",
+  "updatedAt": "2026-12-07T14:24:52.822Z",
   "servers": [
+    {
+      "id": "server-mxdd32fm",
+      "name": "V2Ray 9Tail Metfone",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "free",
+      "config": {
+        "uuid": "9748933e-ea41-4ba1-902f-20ea70cad749",
+        "security": "none",
+        "network": "ws",
+        "path": "/ray",
+        "host": "lb-v2ray.misternut.uk",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxdcmyx6",
       "name": "V2Ray 9Tail",
