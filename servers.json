@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:04:41.588Z",
+  "updatedAt": "2026-12-07T13:10:50.146Z",
   "servers": [
     {
       "id": "server-mxd82f7g",
@@ -9,7 +9,7 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "104.18.1.51",
-      "port": 8080,
+      "port": 8880,
       "tier": "free",
       "config": {
         "host": "www.opensignal.com.freefiremobile-a.akamaihd.net.ready-space-10-new.noninternet.win",
