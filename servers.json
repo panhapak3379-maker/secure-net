@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:23:27.711Z",
+  "updatedAt": "2026-12-08T08:14:58.241Z",
   "servers": [
     {
       "id": "server-mxedg4pl",
@@ -12,7 +12,7 @@
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "sg-cb01.noninternet.win",
+        "host": "sg-cb03.noninternet.win",
         "username": "single",
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
