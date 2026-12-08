@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:07:38.970Z",
+  "updatedAt": "2026-12-08T07:08:45.322Z",
   "servers": [
     {
       "id": "server-mxecfxh9",
@@ -32,7 +32,7 @@
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "bm03.noninternet.win",
+        "host": "bm01.noninternet.win",
         "username": "single",
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
@@ -52,7 +52,7 @@
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "bm03.noninternet.win",
+        "host": "bm01.noninternet.win",
         "username": "single",
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
