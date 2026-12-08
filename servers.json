@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-08T19:05:28.784Z",
+  "updatedAt": "2026-12-08T21:46:33.708Z",
   "servers": [
+    {
+      "id": "server-mxf8bh1m",
+      "name": "SERVER VIETNAM",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "172.64.151.167",
+        "fingerprint": "chrome",
+        "sni": "vnanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "mode": "packet-up",
+        "alpn": "h2",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxf2kbr6",
       "name": "SERVER KH",
