@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T06:30:14.328Z",
+  "updatedAt": "2026-12-08T06:31:31.239Z",
   "servers": [
     {
       "id": "server-mxebkxnc",
@@ -8,7 +8,7 @@
       "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 8880,
       "tier": "free",
       "config": {
