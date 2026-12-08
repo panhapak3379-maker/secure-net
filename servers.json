@@ -1,23 +1,24 @@
 {
-  "updatedAt": "2026-12-08T18:20:44.180Z",
+  "updatedAt": "2026-12-08T18:51:00.473Z",
   "servers": [
     {
       "id": "server-mxf0vzj6",
       "name": "SERVER PREMIUM",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 8080,
-      "tier": "premium",
-      "network": "all",
+      "tier": "free",
+      "network": "metfone",
       "config": {
-        "uuid": "7a44b4fe-2484-4afd-a754-d427f2eec5c1",
-        "security": "none",
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
         "network": "ws",
-        "path": "/",
-        "host": "svpn5june.sksvpn.shop",
-        "fingerprint": "chrome"
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "allowInsecure": false
       }
     },
     {
