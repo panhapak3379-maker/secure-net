@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T04:47:49.753Z",
+  "updatedAt": "2026-12-08T06:15:21.918Z",
   "servers": [
+    {
+      "id": "server-mxeb1wu3",
+      "name": "SERVER SSH 1",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "ready-bd-06.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxdoo4s3",
       "name": "METFONE OVPN",
