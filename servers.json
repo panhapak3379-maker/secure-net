@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T18:52:37.395Z",
+  "updatedAt": "2026-12-08T19:05:28.784Z",
   "servers": [
+    {
+      "id": "server-mxf2kbr6",
+      "name": "SERVER KH",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 2095,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "kh.khmer.qzz.io",
+        "fingerprint": "chrome"
+      }
+    },
     {
       "id": "server-mxf21wrm",
       "name": "SERVER FREE SG",
