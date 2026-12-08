@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T06:31:31.239Z",
+  "updatedAt": "2026-12-08T06:54:13.517Z",
   "servers": [
+    {
+      "id": "server-mxecfxh9",
+      "name": "V2Ray Metfone",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "free",
+      "config": {
+        "uuid": "ce63d90b-d808-42d8-b343-35e1bfff3517",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "svpn1june.sksvpn.shop",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxebkxnc",
       "name": "Cellcard Server 1",
