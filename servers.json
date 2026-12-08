@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-08T10:08:05.108Z",
+  "updatedAt": "2026-12-08T18:10:37.648Z",
   "servers": [
+    {
+      "id": "server-mxf0lpnu",
+      "name": "Server KH",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/",
+        "host": "172.64.151.167",
+        "fingerprint": "chrome",
+        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "mode": "packet-up",
+        "alpn": "h2",
+        "allowInsecure": false
+      }
+    },
     {
       "id": "server-mxefk7z6",
       "name": "SERVER LAOS",
