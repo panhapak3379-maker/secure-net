@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T08:14:58.241Z",
+  "updatedAt": "2026-12-08T08:17:12.158Z",
   "servers": [
+    {
+      "id": "server-mxefeixy",
+      "name": "SERVER SSH MF",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "sg-cb03.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxedg4pl",
       "name": "SERVER SSH 2",
