@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T07:22:15.978Z",
+  "updatedAt": "2026-12-08T07:23:27.711Z",
   "servers": [
+    {
+      "id": "server-mxedg4pl",
+      "name": "SERVER SSH 2",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "sg-cb01.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxecfxh9",
       "name": "V2Ray Metfone",
