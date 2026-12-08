@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2026-12-08T18:10:37.648Z",
+  "updatedAt": "2026-12-08T18:20:44.180Z",
   "servers": [
+    {
+      "id": "server-mxf0vzj6",
+      "name": "SERVER PREMIUM",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "premium",
+      "network": "all",
+      "config": {
+        "uuid": "7a44b4fe-2484-4afd-a754-d427f2eec5c1",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "svpn5june.sksvpn.shop",
+        "fingerprint": "chrome"
+      }
+    },
     {
       "id": "server-mxf0lpnu",
       "name": "Server KH",
