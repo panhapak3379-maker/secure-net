@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-08T08:17:12.158Z",
+  "updatedAt": "2026-12-08T08:22:17.207Z",
   "servers": [
+    {
+      "id": "server-mxefk7z6",
+      "name": "SERVER LAOS",
+      "country": "Laos 🇱🇦",
+      "country_code": "LA",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "free",
+      "config": {
+        "host": "rd-s-1.misternut.uk",
+        "username": "ssh-user-111",
+        "password": "5ZaSzhoHCJBv0532N6bQ6JGg1mSKpr9WUr6ZjCFfrje5E8HRn6KM7WrWz4hmPi20",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "metfone"
+    },
     {
       "id": "server-mxefeixy",
       "name": "SERVER SSH MF",
