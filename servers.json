@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-09T10:02:34.700Z",
+  "updatedAt": "2026-12-09T14:18:25.474Z",
   "servers": [
+    {
+      "id": "server-mxg7qzes-me",
+      "name": "GENERAL SERVER",
+      "country": "Japan 🇯🇵",
+      "country_code": "JP",
+      "protocol": "ssh",
+      "method": "SSH-Direct",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "",
+        "username": "pd456",
+        "password": "486",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "undertesting",
+      "network": "metfone"
+    },
+    {
+      "id": "server-mxg7qzet-ce",
+      "name": "GENERAL SERVER",
+      "country": "Japan 🇯🇵",
+      "country_code": "JP",
+      "protocol": "ssh",
+      "method": "SSH-Direct",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "",
+        "username": "pd456",
+        "password": "486",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxfylsll",
       "name": "SSH SINGAPORE",
