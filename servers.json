@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-12-09T16:27:47.421Z",
+  "updatedAt": "2026-12-09T16:52:52.730Z",
   "servers": [
+    {
+      "id": "server-mxgd9cv3-me",
+      "name": "GAMING SERVER 1",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "premium",
+      "network": "metfone",
+      "config": {
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
+        "fingerprint": "chrome",
+        "dns": "google",
+        "sni": "mike3.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxgd9cv3-ce",
+      "name": "GAMING SERVER 1",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "premium",
+      "network": "cellcard",
+      "config": {
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
+        "fingerprint": "chrome",
+        "dns": "google",
+        "sni": "mike3.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxgcah7h-me",
       "name": "GENERAL SERVER",
@@ -44,22 +90,22 @@
     {
       "id": "server-mxgbz87m-me",
       "name": "GAMING SERVER",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
-      "tier": "free",
+      "tier": "premium",
       "network": "metfone",
       "config": {
-        "uuid": "85bf3d34-4819-4082-a221-d92e6f9f3401",
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
         "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "kh.khmer.qzz.io",
-        "mode": "auto",
+        "dns": "google",
+        "sni": "mike3.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -67,22 +113,22 @@
     {
       "id": "server-mxgbz87o-ce",
       "name": "GAMING SERVER",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
       "protocol": "vless",
       "address": "104.18.1.51",
       "port": 443,
-      "tier": "free",
+      "tier": "premium",
       "network": "cellcard",
       "config": {
-        "uuid": "85bf3d34-4819-4082-a221-d92e6f9f3401",
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
         "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "kh.khmer.qzz.io",
-        "mode": "auto",
+        "dns": "google",
+        "sni": "mike3.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -93,6 +139,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T16:27:47.416Z"
+    "updatedAt": "2026-12-09T16:52:52.709Z"
   }
 }
