@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-09T19:49:10.803Z",
+  "updatedAt": "2026-12-09T19:57:29.372Z",
   "servers": [
+    {
+      "id": "server-mxgjuwtk-me",
+      "name": "Free GTR",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "2e1a829d-6bf1-50a5-9d9c-9ab9d8c0d95e",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/ajk",
+        "host": "ajkvpn.anajakvpn.de5.net",
+        "fingerprint": "chrome",
+        "dns": "google",
+        "sni": "ajkvpn.anajakvpn.de5.net",
+        "mode": "auto",
+        "alpn": "h2,http/1.1"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxgjuwtn-ce",
+      "name": "Free GTR",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 8443,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "2e1a829d-6bf1-50a5-9d9c-9ab9d8c0d95e",
+        "security": "tls",
+        "network": "xhttp",
+        "path": "/ajk",
+        "host": "ajkvpn.anajakvpn.de5.net",
+        "fingerprint": "chrome",
+        "dns": "google",
+        "sni": "ajkvpn.anajakvpn.de5.net",
+        "mode": "auto",
+        "alpn": "h2,http/1.1"
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxgibguw-me",
       "name": "Free",
@@ -289,6 +337,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T19:49:10.799Z"
+    "updatedAt": "2026-12-09T19:57:29.369Z"
   }
 }
