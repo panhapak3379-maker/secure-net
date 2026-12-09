@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:16:59.707Z",
+  "updatedAt": "2026-12-09T16:20:02.072Z",
   "servers": [
     {
       "id": "server-mxgbz87m-me",
@@ -12,15 +12,14 @@
       "tier": "free",
       "network": "metfone",
       "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "uuid": "85bf3d34-4819-4082-a221-d92e6f9f3401",
         "security": "tls",
         "network": "xhttp",
         "path": "/",
-        "host": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "host": "kh.khmer.qzz.io",
         "fingerprint": "chrome",
-        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
-        "mode": "packet-up",
-        "alpn": "h2",
+        "sni": "kh.khmer.qzz.io",
+        "mode": "auto",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -36,15 +35,14 @@
       "tier": "free",
       "network": "cellcard",
       "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "uuid": "85bf3d34-4819-4082-a221-d92e6f9f3401",
         "security": "tls",
         "network": "xhttp",
         "path": "/",
-        "host": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
+        "host": "kh.khmer.qzz.io",
         "fingerprint": "chrome",
-        "sni": "khanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
-        "mode": "packet-up",
-        "alpn": "h2",
+        "sni": "kh.khmer.qzz.io",
+        "mode": "auto",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -93,6 +91,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T16:16:59.703Z"
+    "updatedAt": "2026-12-09T16:20:02.067Z"
   }
 }
