@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-09T19:14:24.912Z",
+  "updatedAt": "2026-12-09T19:49:10.803Z",
   "servers": [
     {
       "id": "server-mxgibguw-me",
       "name": "Free",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
       "tier": "free",
       "network": "metfone",
       "config": {
-        "uuid": "dc163d9c-d23e-4ae1-89da-4f7170266acf",
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
         "security": "tls",
         "network": "xhttp",
         "path": "/",
-        "host": "kh.khmer.qzz.io",
+        "host": "vn.khmer.qzz.io",
         "fingerprint": "chrome",
         "dns": "google",
-        "sni": "kh.khmer.qzz.io",
+        "sni": "vn.khmer.qzz.io",
         "mode": "auto",
         "allowInsecure": false
       },
@@ -28,22 +28,22 @@
     {
       "id": "server-mxgibguz-ce",
       "name": "Free",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
       "protocol": "vless",
       "address": "104.18.1.51",
       "port": 443,
       "tier": "free",
       "network": "cellcard",
       "config": {
-        "uuid": "dc163d9c-d23e-4ae1-89da-4f7170266acf",
+        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
         "security": "tls",
         "network": "xhttp",
         "path": "/",
-        "host": "kh.khmer.qzz.io",
+        "host": "vn.khmer.qzz.io",
         "fingerprint": "chrome",
         "dns": "google",
-        "sni": "kh.khmer.qzz.io",
+        "sni": "vn.khmer.qzz.io",
         "mode": "auto",
         "allowInsecure": false
       },
@@ -289,6 +289,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T19:03:58.230Z"
+    "updatedAt": "2026-12-09T19:49:10.799Z"
   }
 }
