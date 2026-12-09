@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:34:59.652Z",
+  "updatedAt": "2026-12-09T14:36:20.007Z",
   "servers": [
     {
       "id": "server-mxg7qzes-me",
@@ -9,7 +9,7 @@
       "protocol": "ssh",
       "method": "SSH-Direct",
       "address": "172.64.151.167",
-      "port": 80,
+      "port": 8880,
       "tier": "free",
       "config": {
         "host": "www.opensignal.com.hkx1.sumeshop.uk",
@@ -29,7 +29,7 @@
       "protocol": "ssh",
       "method": "SSH-Direct",
       "address": "104.18.1.51",
-      "port": 80,
+      "port": 8880,
       "tier": "free",
       "config": {
         "host": "www.opensignal.com.hkx1.sumeshop.uk",
