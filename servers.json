@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-09T17:59:13.462Z",
+  "updatedAt": "2026-12-09T19:04:25.752Z",
   "servers": [
+    {
+      "id": "server-mxghxs1t-me",
+      "name": "GENERAL SERVER 1",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "ready-space-01.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
+      },
+      "description": "Undertesting 🔧",
+      "network": "metfone"
+    },
+    {
+      "id": "server-mxghxs1v-ce",
+      "name": "GENERAL SERVER 1",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "ready-space-01.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
+      },
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxgfmr5r-me",
       "name": "OVPN",
@@ -201,6 +241,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T17:59:13.456Z"
+    "updatedAt": "2026-12-09T19:03:58.230Z"
   }
 }
