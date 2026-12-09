@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T16:54:07.141Z",
+  "updatedAt": "2026-12-09T16:59:37.496Z",
   "servers": [
     {
-      "id": "server-mxgdazhg-me",
-      "name": "GAMING SERVER PRE",
+      "id": "server-mxgdi6bt-me",
+      "name": "GAMING PRE",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -25,8 +25,8 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-mxgdazhg-ce",
-      "name": "GAMING SERVER PRE",
+      "id": "server-mxgdi6bu-ce",
+      "name": "GAMING PRE",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -86,52 +86,6 @@
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
-    },
-    {
-      "id": "server-mxgbz87m-me",
-      "name": "GAMING SERVER",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "premium",
-      "network": "metfone",
-      "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "mike3.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxgbz87o-ce",
-      "name": "GAMING SERVER",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "premium",
-      "network": "cellcard",
-      "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "mike3.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
     }
   ],
   "announcement": {
@@ -139,6 +93,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T16:54:07.140Z"
+    "updatedAt": "2026-12-09T16:59:37.492Z"
   }
 }
