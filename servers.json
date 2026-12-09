@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-08T21:46:33.708Z",
+  "updatedAt": "2026-12-09T10:02:34.700Z",
   "servers": [
+    {
+      "id": "server-mxfylsll",
+      "name": "SSH SINGAPORE",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "www.opensignal.com.sgctb6.asw315h.uk",
+        "username": "a123",
+        "password": "123123",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
+    {
+      "id": "server-mxefk7z6",
+      "name": "Cellcard LAOS",
+      "country": "Laos 🇱🇦",
+      "country_code": "LA",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 80,
+      "tier": "free",
+      "config": {
+        "host": "rd-s-1.misternut.uk",
+        "username": "ssh-user-111",
+        "password": "5ZaSzhoHCJBv0532N6bQ6JGg1mSKpr9WUr6ZjCFfrje5E8HRn6KM7WrWz4hmPi20",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+      },
+      "description": "Undertesting",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxf8bh1m",
       "name": "SERVER VIETNAM",
