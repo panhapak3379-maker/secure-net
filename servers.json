@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T16:52:52.730Z",
+  "updatedAt": "2026-12-09T16:54:07.141Z",
   "servers": [
     {
-      "id": "server-mxgd9cv3-me",
-      "name": "GAMING SERVER 1",
+      "id": "server-mxgdazhg-me",
+      "name": "GAMING SERVER PRE",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -25,8 +25,8 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-mxgd9cv3-ce",
-      "name": "GAMING SERVER 1",
+      "id": "server-mxgdazhg-ce",
+      "name": "GAMING SERVER PRE",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -139,6 +139,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T16:52:52.709Z"
+    "updatedAt": "2026-12-09T16:54:07.140Z"
   }
 }
