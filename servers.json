@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T14:36:20.007Z",
+  "updatedAt": "2026-12-09T15:19:33.355Z",
   "servers": [
     {
-      "id": "server-mxg7qzes-me",
+      "id": "server-mxg9vytk-me",
       "name": "GENERAL SERVER",
-      "country": "Japan 🇯🇵",
-      "country_code": "JP",
+      "country": "Hong Kong 🇭🇰",
+      "country_code": "HK",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "172.64.151.167",
       "port": 8880,
       "tier": "free",
@@ -18,16 +18,15 @@
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
       },
-      "description": "undertesting",
       "network": "metfone"
     },
     {
-      "id": "server-mxg7qzet-ce",
+      "id": "server-mxg9vytl-ce",
       "name": "GENERAL SERVER",
-      "country": "Japan 🇯🇵",
-      "country_code": "JP",
+      "country": "Hong Kong 🇭🇰",
+      "country_code": "HK",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "104.18.1.51",
       "port": 8880,
       "tier": "free",
@@ -38,320 +37,14 @@
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
       },
-      "description": "undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxfylsll",
-      "name": "SSH SINGAPORE",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "104.18.1.51",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "www.opensignal.com.sgctb6.asw315h.uk",
-        "username": "a123",
-        "password": "123123",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxefk7z6",
-      "name": "Cellcard LAOS",
-      "country": "Laos 🇱🇦",
-      "country_code": "LA",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "104.18.1.51",
-      "port": 80,
-      "tier": "free",
-      "config": {
-        "host": "rd-s-1.misternut.uk",
-        "username": "ssh-user-111",
-        "password": "5ZaSzhoHCJBv0532N6bQ6JGg1mSKpr9WUr6ZjCFfrje5E8HRn6KM7WrWz4hmPi20",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxf8bh1m",
-      "name": "SERVER VIETNAM",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
-        "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "172.64.151.167",
-        "fingerprint": "chrome",
-        "sni": "vnanajakvipxzxz20270630.anajakvpnvip.filegear-sg.me",
-        "mode": "packet-up",
-        "alpn": "h2",
-        "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxf2kbr6",
-      "name": "SERVER KH",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 2095,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
-        "fingerprint": "chrome"
-      }
-    },
-    {
-      "id": "server-mxf21wrm",
-      "name": "SERVER FREE SG",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "network": "all",
-      "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
-        "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxf0vzj6",
-      "name": "SERVER PREMIUM",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
-        "fingerprint": "chrome",
-        "allowInsecure": false
-      }
-    },
-    {
-      "id": "server-mxefk7z6",
-      "name": "SERVER LAOS",
-      "country": "Laos 🇱🇦",
-      "country_code": "LA",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 80,
-      "tier": "free",
-      "config": {
-        "host": "rd-s-1.misternut.uk",
-        "username": "ssh-user-111",
-        "password": "5ZaSzhoHCJBv0532N6bQ6JGg1mSKpr9WUr6ZjCFfrje5E8HRn6KM7WrWz4hmPi20",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxefeixy",
-      "name": "SERVER SSH MF",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "sg-cb03.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxedg4pl",
-      "name": "SERVER SSH 2",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "104.18.1.51",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "sg-cb03.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxecfxh9",
-      "name": "V2Ray Metfone",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "free",
-      "config": {
-        "uuid": "ce63d90b-d808-42d8-b343-35e1bfff3517",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "svpn1june.sksvpn.shop",
-        "fingerprint": "chrome"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxebkxnc",
-      "name": "Cellcard Server 1",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "104.18.1.51",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "bm01.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxeb1wu3",
-      "name": "SERVER SSH 1",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "bm01.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxdoo4s3",
-      "name": "METFONE OVPN",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ovpn",
-      "method": "OVPN-TCP",
-      "address": "172.64.151.167",
-      "port": 80,
-      "tier": "free",
-      "config": {
-        "host": "c9.itimaek.online",
-        "remote": "c9.itimaek.online",
-        "remotePort": 1194,
-        "remoteHostPort": "c9.itimaek.online:1194",
-        "remoteProxy": "172.64.151.167:80",
-        "customOptions": false,
-        "payload": "GET / HTTP/1.1[crlf]Host:[host][crlf]Connection: upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "username": "aekvpn",
-        "password": "aekvpn",
-        "dns": "default",
-        "ca": "-----BEGIN CERTIFICATE-----\nMIIEzzCCA7egAwIBAgIJANKFZRXMc7qdMA0GCSqGSIb3DQEBCwUAMIGfMQswCQYD\nVQQGEwJUSDELMAkGA1UECBMCTksxEjAQBgNVBAcTCUlPRlZQTi1DQTESMBAGA1UE\nChMJSU9GVlBOLUNBMQ0wCwYDVQQLEwRIT01FMRUwEwYDVQQDEwxJT0ZWUE4tQ0Eg\nQ0ExDzANBgNVBCkTBklPRlZQTjEkMCIGCSqGSIb3DQEJARYVYWtrYXJhbml0LjlA\nZ21haWwuY29tMCAXDTIyMTEwNDE4MzgyOVoYDzMwMjIwMzA3MTgzODI5WjCBnzEL\nMAkGA1UEBhMCVEgxCzAJBgNVBAgTAk5LMRIwEAYDVQQHEwlJT0ZWUE4tQ0ExEjAQ\nBgNVBAoTCUlPRlZQTi1DQTENMAsGA1UECxMESE9NRTEVMBMGA1UEAxMMSU9GVlBO\nLUNBIENBMQ8wDQYDVQQpEwZJT0ZWUE4xJDAiBgkqhkiG9w0BCQEWFWFra2FyYW5p\ndC45QGdtYWlsLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAOhY\nbt7rcdBnMX4JM77XnssKrygBNBrR/tcQV2bgewZ0tiOyQrWaPCL3jWAqaIKlbA+m\nIjhgjePYnwADM5rAFxXQu6uX+Z3aXNMcHOj4qSLS9UTAbNAI/K1jSOAFV1ZamTzC\nWexgauOEHoJqjUzqcgTzgYsmsfb82DOs6tTFJlAg49bZ5hqyAZrgoIuIVXkMYcNl\nqDLAVfH0PDsHNxOA2kRc/YNgMLqYchFEDx2WuPbX0bSpTD1hM0NH0SHiUyGPUT/P\nrESAFKgUro3IPwLWO4FkC5NcDpS8/j1tJk5GJDfMXjFtIPjhWsTIHBBv+8TmP9Gu\n83vr19oDod0TtwfWD+MCAwEAAaOCAQgwggEEMB0GA1UdDgQWBBS685XSYeFjmZab\nbn1TufzbWy0S4DCB1AYDVR0jBIHMMIHJgBS685XSYeFjmZabbn1TufzbWy0S4KGB\npaSBojCBnzELMAkGA1UEBhMCVEgxCzAJBgNVBAgTAk5LMRIwEAYDVQQHEwlJT0ZW\nUE4tQ0ExEjAQBgNVBAoTCUlPRlZQTi1DQTENMAsGA1UECxMESE9NRTEVMBMGA1UE\nAxMMSU9GVlBOLUNBIENBMQ8wDQYDVQQpEwZJT0ZWUE4xJDAiBgkqhkiG9w0BCQEW\nFWFra2FyYW5pdC45QGdtYWlsLmNvbYIJANKFZRXMc7qdMAwGA1UdEwQFMAMBAf8w\nDQYJKoZIhvcNAQELBQADggEBABVr+hcTBiHe1Ttgzf+wVijSuIYVaPj8uvIeQbZX\n8598B9ehGWYw3OJaaGXjA2jzUlDDrySXiqANX1EYI87tUhbnoxytH8t6kIJiVFAF\nx0qoV2oNnWkvTPd6nggnuqNkAZyep13ugvn4tzn9uwP5xZJ4egHvriAqZUXZa/Z7\natj2HkDzh3e9X09KQtfAeSTvJ+W58KHumdSecpXBHm4o+uo0R0L5vCGqgEqGqeMX\n9l2IQMLP9nfTCRlPiNobly+6ikebNqA1spLZOIzrZLABin+5HIAZqQ7W0pn44I1l\nUA1uJa/KhwyEXOA7hWqL8gaKqIkIKcXZq2bS8YqZBS3wZ7c=\n-----END CERTIFICATE-----",
-        "globalOptions": "resolv-retry infinite\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nmachine-readable-output\nallow-recursive-routing\nifconfig-nowarn\nconnect-retry 2 300\ncomp-lzo\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\ncipher AES-256-CBC\nfloat\npreresolve\nkeepalive 10 120\nsetenv opt block-outside-dns\nsndbuf 0\nrcvbuf 0",
-        "ovpn": "# Config for OpenVPN 2.x\n# Enables connection to GUI\nmanagement /data/user/0/xyz.easypro.httpcustom/cache/mgmtsocket unix\nmanagement-client\nmanagement-query-passwords\nmanagement-hold\n\nsetenv IV_GUI_VER \"HTTP Custom v6.9.14-RC92 (645)\" \nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"34 14 arm64-v8a OPPO bengal CPH2461\"\nmachine-readable-output\nallow-recursive-routing\nifconfig-nowarn\nclient\nverb 4\nconnect-retry 2 300\nresolv-retry 10\ndev tun\nremote c9.itimaek.online 1194 tcp-client\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIEzzCCA7egAwIBAgIJANKFZRXMc7qdMA0GCSqGSIb3DQEBCwUAMIGfMQswCQYD\nVQQGEwJUSDELMAkGA1UECBMCTksxEjAQBgNVBAcTCUlPRlZQTi1DQTESMBAGA1UE\nChMJSU9GVlBOLUNBMQ0wCwYDVQQLEwRIT01FMRUwEwYDVQQDEwxJT0ZWUE4tQ0Eg\nQ0ExDzANBgNVBCkTBklPRlZQTjEkMCIGCSqGSIb3DQEJARYVYWtrYXJhbml0LjlA\nZ21haWwuY29tMCAXDTIyMTEwNDE4MzgyOVoYDzMwMjIwMzA3MTgzODI5WjCBnzEL\nMAkGA1UEBhMCVEgxCzAJBgNVBAgTAk5LMRIwEAYDVQQHEwlJT0ZWUE4tQ0ExEjAQ\nBgNVBAoTCUlPRlZQTi1DQTENMAsGA1UECxMESE9NRTEVMBMGA1UEAxMMSU9GVlBO\nLUNBIENBMQ8wDQYDVQQpEwZJT0ZWUE4xJDAiBgkqhkiG9w0BCQEWFWFra2FyYW5p\ndC45QGdtYWlsLmNvbTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAOhY\nbt7rcdBnMX4JM77XnssKrygBNBrR/tcQV2bgewZ0tiOyQrWaPCL3jWAqaIKlbA+m\nIjhgjePYnwADM5rAFxXQu6uX+Z3aXNMcHOj4qSLS9UTAbNAI/K1jSOAFV1ZamTzC\nWexgauOEHoJqjUzqcgTzgYsmsfb82DOs6tTFJlAg49bZ5hqyAZrgoIuIVXkMYcNl\nqDLAVfH0PDsHNxOA2kRc/YNgMLqYchFEDx2WuPbX0bSpTD1hM0NH0SHiUyGPUT/P\nrESAFKgUro3IPwLWO4FkC5NcDpS8/j1tJk5GJDfMXjFtIPjhWsTIHBBv+8TmP9Gu\n83vr19oDod0TtwfWD+MCAwEAAaOCAQgwggEEMB0GA1UdDgQWBBS685XSYeFjmZab\nbn1TufzbWy0S4DCB1AYDVR0jBIHMMIHJgBS685XSYeFjmZabbn1TufzbWy0S4KGB\npaSBojCBnzELMAkGA1UEBhMCVEgxCzAJBgNVBAgTAk5LMRIwEAYDVQQHEwlJT0ZW\nUE4tQ0ExEjAQBgNVBAoTCUlPRlZQTi1DQTENMAsGA1UECxMESE9NRTEVMBMGA1UE\nAxMMSU9GVlBOLUNBIENBMQ8wDQYDVQQpEwZJT0ZWUE4xJDAiBgkqhkiG9w0BCQEW\nFWFra2FyYW5pdC45QGdtYWlsLmNvbYIJANKFZRXMc7qdMAwGA1UdEwQFMAMBAf8w\nDQYJKoZIhvcNAQELBQADggEBABVr+hcTBiHe1Ttgzf+wVijSuIYVaPj8uvIeQbZX\n8598B9ehGWYw3OJaaGXjA2jzUlDDrySXiqANX1EYI87tUhbnoxytH8t6kIJiVFAF\nx0qoV2oNnWkvTPd6nggnuqNkAZyep13ugvn4tzn9uwP5xZJ4egHvriAqZUXZa/Z7\natj2HkDzh3e9X09KQtfAeSTvJ+W58KHumdSecpXBHm4o+uo0R0L5vCGqgEqGqeMX\n9l2IQMLP9nfTCRlPiNobly+6ikebNqA1spLZOIzrZLABin+5HIAZqQ7W0pn44I1l\nUA1uJa/KhwyEXOA7hWqL8gaKqIkIKcXZq2bS8YqZBS3wZ7c=\n-----END CERTIFICATE-----\n</ca>\ncomp-lzo\nroute 0.0.0.0  0.0.0.0 vpn_gateway\nroute 104.16.125.32  255.255.255.255 net_gateway\nroute 172.64.151.167  255.255.255.255 net_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nnobind\nremote-cert-tls server\ncipher AES-256-CBC\nfloat\npersist-tun\n# persist-tun also enables pre resolving to avoid DNS resolve problem\npreresolve\n# Use system proxy setting\nmanagement-query-proxy\n# Custom configuration options\n# You are on your on own here :)\n# These options found in the config file do not map to config settings:\nkeepalive 10 120 \nsetenv opt block-outside-dns \nsndbuf 0 \nrcvbuf 0 \nresolv-retry 5"
-      },
-      "description": "Undertesting",
-      "network": "metfone"
-    },
-    {
-      "id": "server-mxdf5eal",
-      "name": "CELLCARD SERVER VIP 1",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "vip",
-      "config": {
-        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
-        "security": "tls",
-        "network": "ws",
-        "path": "/water/v1",
-        "host": "watermelon.mytel.click",
-        "fingerprint": "chrome",
-        "sni": "watermelon.mytel.click",
-        "allowInsecure": false
-      },
-      "description": "Undertesting",
-      "network": "cellcard"
-    },
-    {
-      "id": "server-mxdezh80",
-      "name": "CELLCARD SERVER FREE 1",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 80,
-      "tier": "free",
-      "config": {
-        "uuid": "9748933e-ea41-4ba1-902f-20ea70cad749",
-        "security": "none",
-        "network": "ws",
-        "path": "/ray",
-        "host": "lb-v2ray.misternut.uk",
-        "fingerprint": "chrome"
-      },
-      "description": "Undertesting",
       "network": "cellcard"
     }
-  ]
+  ],
+  "announcement": {
+    "enabled": false,
+    "title": "សេចក្តីប្រកាស",
+    "style": "info",
+    "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
+    "updatedAt": "2026-12-09T15:19:33.341Z"
+  }
 }
