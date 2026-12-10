@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-09T20:00:13.722Z",
+  "updatedAt": "2026-12-10T07:14:23.380Z",
   "servers": [
+    {
+      "id": "server-mxh80zut-me",
+      "name": "Gaming Server",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike2.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike2.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxh80zuu-ce",
+      "name": "Gaming Server",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike2.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike2.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxgjyg99-me",
       "name": "CAMBODIA",
@@ -339,6 +383,6 @@
     "title": "សេចក្តីប្រកាស",
     "style": "success",
     "message": "កម្មវិធីកំពុងស្ថិតក្រោមការសាកល្បង",
-    "updatedAt": "2026-12-09T20:00:13.717Z"
+    "updatedAt": "2026-12-10T07:14:23.359Z"
   }
 }
