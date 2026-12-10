@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-10T18:57:52.534Z",
+  "updatedAt": "2026-12-10T18:59:25.843Z",
   "servers": [
+    {
+      "id": "server-mxhx4ti2-me",
+      "name": "GENERAL SERVER 2",
+      "country": "Hong Kong 🇭🇰",
+      "country_code": "HK",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "www.opensignal.com.hkx1.sumeshop.uk",
+        "username": "pd456",
+        "password": "486",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting 🔧",
+      "network": "metfone"
+    },
+    {
+      "id": "server-mxhx4ti4-ce",
+      "name": "GENERAL SERVER 2",
+      "country": "Hong Kong 🇭🇰",
+      "country_code": "HK",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "www.opensignal.com.hkx1.sumeshop.uk",
+        "username": "pd456",
+        "password": "486",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxha1292-me",
       "name": "Gaming Server kh",
@@ -92,54 +132,24 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-mxgjyg99-me",
-      "name": "CAMBODIA",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
+      "id": "server-mxghxs1t-me",
+      "name": "GENERAL SERVER 1",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 8443,
+      "port": 8880,
       "tier": "free",
-      "network": "metfone",
       "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "ajkvpn.anajakvpn.de5.net",
-        "mode": "auto",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
+        "host": "ready-space-01.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
       },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxgjyg9a-ce",
-      "name": "CAMBODIA",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 8443,
-      "tier": "free",
-      "network": "cellcard",
-      "config": {
-        "uuid": "69db9ce7-ba3a-41ab-b5d3-67e39148d27b",
-        "security": "tls",
-        "network": "xhttp",
-        "path": "/",
-        "host": "kh.khmer.qzz.io",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "ajkvpn.anajakvpn.de5.net",
-        "mode": "auto",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
+      "description": "Undertesting 🔧",
+      "network": "metfone"
     },
     {
       "id": "server-mxgibguw-me",
@@ -188,26 +198,6 @@
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxghxs1t-me",
-      "name": "GENERAL SERVER 1",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "ssh",
-      "method": "SSH-WS",
-      "address": "172.64.151.167",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "ready-space-01.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
-      },
-      "description": "Undertesting 🔧",
-      "network": "metfone"
     },
     {
       "id": "server-mxghxs1v-ce",
@@ -343,7 +333,7 @@
     },
     {
       "id": "server-mxgfgidh-me",
-      "name": "GAMING PRE",
+      "name": "GAMING PREM",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "vless",
@@ -364,7 +354,7 @@
     },
     {
       "id": "server-mxgfgidh-ce",
-      "name": "GAMING PRE",
+      "name": "GAMING PREM",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "vless",
