@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-12T03:47:15.792Z",
+  "updatedAt": "2026-12-12T03:50:57.608Z",
   "servers": [
-    {
-      "id": "server-mxgfgidh-me",
-      "name": "GAMING PREM",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 80,
-      "tier": "premium",
-      "network": "metfone",
-      "config": {
-        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
-        "security": "none",
-        "network": "ws",
-        "path": "/ray",
-        "host": "lb-v2ray.misternut.uk",
-        "fingerprint": "chrome",
-        "dns": "google"
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxgfgidh-ce",
-      "name": "GAMING PREM",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 80,
-      "tier": "premium",
-      "network": "cellcard",
-      "config": {
-        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
-        "security": "none",
-        "network": "ws",
-        "path": "/ray",
-        "host": "lb-v2ray.misternut.uk",
-        "fingerprint": "chrome",
-        "dns": "google"
-      },
-      "description": "Undertesting 🔧"
-    },
     {
       "id": "server-mxgcah7h-ce",
       "name": "GENERAL SERVER",
@@ -64,33 +22,13 @@
       "network": "cellcard"
     },
     {
-      "id": "server-mxgcah7h-me",
-      "name": "GENERAL SERVER",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "ssh",
-      "method": "SSH-Direct",
-      "address": "172.64.151.167",
-      "port": 8880,
-      "tier": "free",
-      "config": {
-        "host": "sg-cb03.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
-      },
-      "description": "Undertesting 🔧",
-      "network": "metfone"
-    },
-    {
       "id": "server-mxjtispt-me",
       "name": "Test OVPN",
       "country": "Hong Kong 🇭🇰",
       "country_code": "HK",
       "protocol": "ovpn",
       "method": "OVPN-TCP",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 80,
       "tier": "free",
       "network": "metfone",
@@ -99,7 +37,7 @@
         "remote": "www.opensignal.com.hkx1.sumeshop.uk",
         "remotePort": 1194,
         "remoteHostPort": "www.opensignal.com.hkx1.sumeshop.uk:1194",
-        "remoteProxy": "172.64.151.167:80",
+        "remoteProxy": "104.18.1.51:80",
         "proto": "tcp",
         "cipher": "AES-256-CBC",
         "auth": "SHA1",
@@ -110,7 +48,7 @@
         "password": "486",
         "dns": "default",
         "globalOptions": "client\ndev tun\nproto tcp\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nnobind\nredirect-gateway def1\npersist-key\npersist-tun\nuser nobody\ngroup nogroup\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4",
-        "ovpn": "client\ndev tun\nproto tcp\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nnobind\nredirect-gateway def1\npersist-key\npersist-tun\nuser nobody\ngroup nogroup\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nremote www.opensignal.com.hkx1.sumeshop.uk 1194\nhttp-proxy 172.64.151.167 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\nMIIGHTCCBAWgAwIBAgIUF+cjlwxvdSXmTfX8yQn+Q4gy0L4wDQYJKoZIhvcNAQEL\nBQAwWzELMAkGA1UEBhMCVEgxDDAKBgNVBAgMA0JLSzEMMAoGA1UEBwwDQktLMQ8w\nDQYDVQQKDAZUSEFJNEcxHzAdBgkqhkiG9w0BCQEWEHRlcHlvbkBnbWFpbC5jb20w\nHhcNMjIxMDMwMDc0NjAyWhcNMzIxMDI3MDc0NjAyWjBbMQswCQYDVQQGEwJUSDEM\nMAoGA1UECAwDQktLMQwwCgYDVQQHDANCS0sxDzANBgNVBAoMBlRIQUk0RzEfMB0G\nCSqGSIb3DQEJARYQdGVweW9uQGdtYWlsLmNvbTCCAiIwDQYJKoZIhvcNAQEBBQAD\nggIPADCCAgoCggIBAL60RswdU9LP0Fox3I65paWyVLdBpu33memKvOWTpm7jtdjW\nDTZwkFB517ZS+MgMr+rpmbfRKh0e6tmcpar+1ixVwHwVWMijMR95yIBYgxQh8Wlr\n45aAf747HWFWYnW6YR5uQkG+WDj0P6k53JtvICxqK+ca11u2fvfALE0CThl4IRHB\n6MxcLKrnZYdmtwPFqIrB73UZWIaoV0KYnOjnOFXTT7qXd1CR6OsTZi/VIq8vFYsy\nU/eqhNgG4rvva4N+iQOv3kaBXo3u2trZxqK+Eia1BK7k/R4IFnxSaQsFLfnCuiay\nXUZ1jp2NIQ4aUFYAjOCuEU5Cw1jFWQ7mZyBIX9sUWPkDnkjDVGUgaazEG5vaC6em\na3cPWWOC5G+d2KLgOgmSbUhSZ+Nvoj5HaihZLem1PF4tYaXlBR/IOiTxECQA97qi\nGYv0OyBp7pPG2nFviu7Gzcvcn1rwb1LpoeRM6U0pl5VQyqi8+wuMOyTXZ3Hb9xu9\n019+J6d9AZXYC8RbOdGDSxJStDZ9DSfzr+fpRf3WhbgH5qWu0aH5zs9a88FLKzZk\nWcjYHcWGmn7EKY8nVoQbsIwHWjhEprJ8Kx/MtG6hBAEoz0se8fm2hZ5mo4z2uE09\nlg12hwU8CRxmKE4yaVJCcAnRpOH+dX/tks/uzVR9tyhq3AGi3FD9DoZYh4SXAgMB\nAAGjgdgwgdUwHQYDVR0OBBYEFPRhVd6faqYKZhvgns6R4DF2qsLxMIGYBgNVHSME\ngZAwgY2AFPRhVd6faqYKZhvgns6R4DF2qsLxoV+kXTBbMQswCQYDVQQGEwJUSDEM\nMAoGA1UECAwDQktLMQwwCgYDVQQHDANCS0sxDzANBgNVBAoMBlRIQUk0RzEfMB0G\nCSqGSIb3DQEJARYQdGVweW9uQGdtYWlsLmNvbYIUF+cjlwxvdSXmTfX8yQn+Q4gy\n0L4wDAYDVR0TBAUwAwEB/zALBgNVHQ8EBAMCAQYwDQYJKoZIhvcNAQELBQADggIB\nALCMN1CdxkUCxsFkPimqqe1OxHnNFGEgVZOFdrSfrM8HgRRxM4n+25dzWK6qlp2I\na+aUuw2d/T3Z+h5JKGfCtH+PETHB+YgeNqxRoM5pt4RPdjihYPL17cdm9FQQ3LkK\nV4ZrhsLOjTdzcKD/H75Wl9eFXtN7iNgdIM38yvazaIjeuObDrweduAQrWf7qbSgq\nU9HU07R/AxUrrkP4jvhHBpZ7Yi38k3g1OLdrSwkCjLLef0NVlR1yIlaJ18GsOClM\nd6O8ZwKv+++Az8Z6qIp1qr0aGoME8qgVfTf1BWWtV8Ls0BrXyPJc/iJBxj5u9H2K\njcVqlYwQxXb4xg+r4i1XTg2u+Dmg4pahNTxFhlwBSsrMwzLSIrZA6P0bc/AaSNZI\n7pzt+esoVT0xzCC7mjIeCvk9JMBZOL3+chkEVV2nAn1NpossWUrvQzlgJa0qSZy2\n8oSpqoUYiC0cPkwmkCYpf0QwjBXClpbr6S9ixkmPVWhf56RQDE03xZJKjHrT4ZJm\nyWsQmdQNHDDgGC3hCW77qXvJ+0EcpYuGDkL4KEjm4yHGlTY6lp4SYQ/UI6iwB0JC\ngEZNhpwOFxSSfL9td0kqGFcUSYFmXC7tLtbRFzuSDh2WQ0FpUWN8Pro65+UZGt8x\nbGpXrc5zohEJkXoURLSk6AbbQpQySHCshTQAYdZEBil0\n-----END CERTIFICATE-----\n</ca>",
+        "ovpn": "client\ndev tun\nproto tcp\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nnobind\nredirect-gateway def1\npersist-key\npersist-tun\nuser nobody\ngroup nogroup\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nremote www.opensignal.com.hkx1.sumeshop.uk 1194\nhttp-proxy 104.18.1.51 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----\n</ca>",
         "ca": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
       }
     },
@@ -249,6 +187,68 @@
         "dns": "google",
         "sni": "mike3.smartssh.org",
         "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxgfgidh-ce",
+      "name": "GAMING PREM",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 80,
+      "tier": "premium",
+      "network": "cellcard",
+      "config": {
+        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
+        "security": "none",
+        "network": "ws",
+        "path": "/ray",
+        "host": "lb-v2ray.misternut.uk",
+        "fingerprint": "chrome",
+        "dns": "google"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxgcah7h-me",
+      "name": "GENERAL SERVER",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-Direct",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "sg-cb03.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "google"
+      },
+      "description": "Undertesting 🔧",
+      "network": "metfone"
+    },
+    {
+      "id": "server-mxgfgidh-me",
+      "name": "GAMING PREM",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "premium",
+      "network": "metfone",
+      "config": {
+        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
+        "security": "none",
+        "network": "ws",
+        "path": "/ray",
+        "host": "lb-v2ray.misternut.uk",
+        "fingerprint": "chrome",
+        "dns": "google"
       },
       "description": "Undertesting 🔧"
     },
