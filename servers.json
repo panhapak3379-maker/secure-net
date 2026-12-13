@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-12T16:41:32.758Z",
+  "updatedAt": "2026-12-13T07:53:12.034Z",
   "servers": [
+    {
+      "id": "server-mxljqp2i-me",
+      "name": "Gaming TH 🎮",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8080,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "84046830-acb9-47e3-e29f-c4ebe5c8a04f",
+        "security": "none",
+        "network": "ws",
+        "path": "/v2ray",
+        "host": "free4june.sksvpn.shop",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxljqp2j-ce",
+      "name": "Gaming TH 🎮",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 8080,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "84046830-acb9-47e3-e29f-c4ebe5c8a04f",
+        "security": "none",
+        "network": "ws",
+        "path": "/v2ray",
+        "host": "free4june.sksvpn.shop",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxkn6izy",
       "name": "Testing",
