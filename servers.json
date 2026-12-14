@@ -1,82 +1,16 @@
 {
-  "updatedAt": "2026-12-14T14:59:15.213Z",
+  "updatedAt": "2026-12-14T15:09:09.127Z",
   "servers": [
-    {
-      "id": "server-mxnee5lg-me",
-      "name": "Gaming Free Fast 🎮",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxnedyjr-me",
-      "name": "Gaming Free Fast🎮",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxnedyjs-ce",
-      "name": "Gaming Free Fast 🎮",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "free",
-      "network": "cellcard",
-      "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
     {
       "id": "server-mxljqp2i-me",
       "name": "Gaming Free 🎮",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "vless",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 8080,
       "tier": "free",
-      "network": "metfone",
+      "network": "cellcard",
       "config": {
         "uuid": "84046830-acb9-47e3-e29f-c4ebe5c8a04f",
         "security": "none",
@@ -147,19 +81,19 @@
     {
       "id": "server-mxgcah7h-ce",
       "name": "General Server",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "104.18.1.51",
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "sg-cb03.noninternet.win",
+        "host": "bm01.noninternet.win",
         "username": "single",
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
+        "dns": "default"
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
@@ -255,19 +189,19 @@
     {
       "id": "server-mxgcah7h-me",
       "name": "General Server",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "ssh",
-      "method": "SSH-Direct",
+      "method": "SSH-WS",
       "address": "172.64.151.167",
       "port": 8880,
       "tier": "free",
       "config": {
-        "host": "sg-cb03.noninternet.win",
+        "host": "bm01.noninternet.win",
         "username": "single",
         "password": "new1993",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "google"
+        "dns": "default"
       },
       "description": "Undertesting 🔧",
       "network": "metfone"
