@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T15:18:18.430Z",
+  "updatedAt": "2026-12-14T17:44:46.208Z",
   "servers": [
     {
       "id": "server-mxnf395m-me",
@@ -9,14 +9,13 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "premium",
+      "port": 8880,
+      "tier": "free",
       "config": {
         "host": "sg-cb03.noninternet.win",
         "username": "single",
         "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
       },
       "description": "Undertesting 🔧",
       "network": "metfone"
@@ -29,14 +28,13 @@
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "104.18.1.51",
-      "port": 8080,
-      "tier": "premium",
+      "port": 8880,
+      "tier": "free",
       "config": {
         "host": "sg-cb03.noninternet.win",
         "username": "single",
         "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
