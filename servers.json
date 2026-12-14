@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-14T14:34:31.028Z",
+  "updatedAt": "2026-12-14T14:59:15.213Z",
   "servers": [
+    {
+      "id": "server-mxnee5lg-me",
+      "name": "Gaming Free Fast 🎮",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike1.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxnedyjr-me",
+      "name": "Gaming Free Fast🎮",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike1.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxnedyjs-ce",
+      "name": "Gaming Free Fast 🎮",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike1.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxljqp2i-me",
       "name": "Gaming Free 🎮",
