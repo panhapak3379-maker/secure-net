@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:58:29.245Z",
+  "updatedAt": "2026-12-15T20:24:31.428Z",
   "servers": [
     {
       "id": "server-mxp4gm47-me",
@@ -131,7 +131,7 @@
     },
     {
       "id": "server-mxnf395m-me",
-      "name": "Server General Fast",
+      "name": "Server Normal",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "ssh",
@@ -150,7 +150,7 @@
     },
     {
       "id": "server-mxnf395n-ce",
-      "name": "Server General Fast",
+      "name": "Server Normal",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "ssh",
