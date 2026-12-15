@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-14T17:44:46.208Z",
+  "updatedAt": "2026-12-15T13:58:56.142Z",
   "servers": [
+    {
+      "id": "server-mxorozil-me",
+      "name": "Gaming Server 🥈",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "vip",
+      "network": "metfone",
+      "config": {
+        "uuid": "51979aa3-8634-4f94-b042-5d0e8a1d8455",
+        "security": "tls",
+        "network": "ws",
+        "path": "/luck/v1",
+        "host": "lucky.mytel.click",
+        "fingerprint": "chrome",
+        "sni": "lucky.mytel.click",
+        "allowInsecure": false
+      },
+      "description": "លេងហ្គេមបាន Ms ទាប 🎮"
+    },
+    {
+      "id": "server-mxorozil-ce",
+      "name": "Gaming Server 🥈",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "vip",
+      "network": "cellcard",
+      "config": {
+        "uuid": "51979aa3-8634-4f94-b042-5d0e8a1d8455",
+        "security": "tls",
+        "network": "ws",
+        "path": "/luck/v1",
+        "host": "lucky.mytel.click",
+        "fingerprint": "chrome",
+        "sni": "lucky.mytel.click",
+        "allowInsecure": false
+      },
+      "description": "លេងហ្គេមបាន Ms ទាប 🎮"
+    },
+    {
+      "id": "server-mxoro3ly-me",
+      "name": "Gaming Server 🥇",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "vip",
+      "network": "metfone",
+      "config": {
+        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
+        "security": "tls",
+        "network": "ws",
+        "path": "/water/v1",
+        "host": "watermelon.mytel.click",
+        "fingerprint": "chrome",
+        "sni": "watermelon.mytel.click",
+        "allowInsecure": false
+      },
+      "description": "លេងហ្គេមបាន Ms ទាប 🎮"
+    },
+    {
+      "id": "server-mxoro3lz-ce",
+      "name": "Gaming Server 🥇",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 443,
+      "tier": "vip",
+      "network": "cellcard",
+      "config": {
+        "uuid": "3a4d9e9b-f10a-4ecd-9e1d-15b267187192",
+        "security": "tls",
+        "network": "ws",
+        "path": "/water/v1",
+        "host": "watermelon.mytel.click",
+        "fingerprint": "chrome",
+        "sni": "watermelon.mytel.click",
+        "allowInsecure": false
+      },
+      "description": "លេងហ្គេមបាន Ms ទាប 🎮"
+    },
     {
       "id": "server-mxnf395m-me",
       "name": "General Server Fast",
@@ -177,73 +265,6 @@
       "network": "cellcard"
     },
     {
-      "id": "server-mxh80zut-me",
-      "name": "Gaming Server 🥇",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "vip",
-      "network": "metfone",
-      "config": {
-        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike2.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike2.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxh80zuu-ce",
-      "name": "Gaming Server 🥇",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "vip",
-      "network": "cellcard",
-      "config": {
-        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike2.smartssh.org",
-        "fingerprint": "chrome",
-        "sni": "mike2.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxgfhls1-me",
-      "name": "Gaming Server 🥈",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "vip",
-      "network": "metfone",
-      "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "mike3.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
       "id": "server-mxgcah7h-me",
       "name": "General Server",
       "country": "Thailand 🇹🇭",
@@ -262,29 +283,6 @@
       },
       "description": "Undertesting 🔧",
       "network": "metfone"
-    },
-    {
-      "id": "server-mxgfhls2-ce",
-      "name": "Gaming Server 🥈",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "vip",
-      "network": "cellcard",
-      "config": {
-        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
-        "security": "tls",
-        "network": "ws",
-        "path": "/vless_juan",
-        "host": "mike3.smartssh.org",
-        "fingerprint": "chrome",
-        "dns": "google",
-        "sni": "mike3.smartssh.org",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
     }
   ],
   "announcement": {
