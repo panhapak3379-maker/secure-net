@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T16:46:34.380Z",
+  "updatedAt": "2026-12-16T17:15:48.586Z",
   "servers": [
     {
-      "id": "server-mxqd4fmt-me",
-      "name": "Low Ping",
+      "id": "server-mxqe641x-me",
+      "name": "Low Ms",
       "country": "Vietnam 🇻🇳",
       "country_code": "VN",
       "protocol": "vless",
@@ -25,8 +25,8 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-mxqd4fmu-ce",
-      "name": "Low Ping",
+      "id": "server-mxqe641y-ce",
+      "name": "Low Ms",
       "country": "Vietnam 🇻🇳",
       "country_code": "VN",
       "protocol": "vless",
