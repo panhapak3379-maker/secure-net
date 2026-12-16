@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-16T17:59:16.183Z",
+  "updatedAt": "2026-12-16T18:38:49.759Z",
   "servers": [
+    {
+      "id": "server-mxqh4ndh-me",
+      "name": "Test SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 2086,
+      "tier": "free",
+      "config": {
+        "host": "readyidc-01.dekwatt-vpn.xyz",
+        "username": "iDThft5Ku0",
+        "password": "iDThft5Ku0",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting 🔧",
+      "network": "metfone"
+    },
+    {
+      "id": "server-mxqh4ndi-ce",
+      "name": "Test SSH",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 2086,
+      "tier": "free",
+      "config": {
+        "host": "readyidc-01.dekwatt-vpn.xyz",
+        "username": "iDThft5Ku0",
+        "password": "iDThft5Ku0",
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
+      },
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
+    },
     {
       "id": "server-mxqews7v-me",
       "name": "Server Khmer",
