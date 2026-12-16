@@ -1,6 +1,54 @@
 {
-  "updatedAt": "2026-12-16T17:29:40.601Z",
+  "updatedAt": "2026-12-16T17:37:11.033Z",
   "servers": [
+    {
+      "id": "server-mxqews7v-me",
+      "name": "Server Khmer",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 8443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "grpc",
+        "path": "/",
+        "host": "kh.anajakvpn.de5.net",
+        "fingerprint": "chrome",
+        "sni": "kh.anajakvpn.de5.net",
+        "mode": "gun",
+        "alpn": "h2",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxqews7y-ce",
+      "name": "Server Khmer",
+      "country": "Cambodia 🇰🇭",
+      "country_code": "KH",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 8443,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
+        "security": "tls",
+        "network": "grpc",
+        "path": "/",
+        "host": "kh.anajakvpn.de5.net",
+        "fingerprint": "chrome",
+        "sni": "kh.anajakvpn.de5.net",
+        "mode": "gun",
+        "alpn": "h2",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxqenxs1-me",
       "name": "Low Ping",
@@ -52,52 +100,6 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-mxqe641x-me",
-      "name": "Low Ms",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "free",
-      "network": "metfone",
-      "config": {
-        "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
-        "security": "tls",
-        "network": "grpc",
-        "path": "mekong",
-        "host": "172.64.151.167",
-        "fingerprint": "chrome",
-        "mode": "gun",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxqe641y-ce",
-      "name": "Low Ms",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "free",
-      "network": "cellcard",
-      "config": {
-        "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
-        "security": "tls",
-        "network": "grpc",
-        "path": "mekong",
-        "host": "172.64.151.167",
-        "fingerprint": "chrome",
-        "mode": "gun",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
       "id": "server-mxqbpra2-me",
       "name": "Test OVPN",
       "country": "Cambodia 🇰🇭",
@@ -126,39 +128,6 @@
         "globalOptions": "client\ndev tun\nproto tcp-client\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nconnect-retry 2 300\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nfloat\nkeepalive 10 120",
         "pem": "client\ndev tun\nproto tcp-client\nremote www.opensignal.com.sgctb2.asw315h.uk 1194\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\nhttp-proxy 104.16.125.32 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----\n</ca>\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nmachine-readable-output\nallow-recursive-routing\nifconfig-nowarn\nconnect-retry 2 300\ncomp-lzo\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\ncipher AES-256-CBC\nfloat\npreresolve\nkeepalive 10 120\nsetenv opt block-outside-dns\nsndbuf 0\nrcvbuf 0\nverb 3",
         "ovpn": "client\ndev tun\nproto tcp-client\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nconnect-retry 2 300\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nfloat\nkeepalive 10 120\nremote www.opensignal.com.sgctb2.asw315h.uk 1194\nhttp-proxy 172.64.151.167 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----\n</ca>",
-        "ca": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxqbpra3-ce",
-      "name": "Test OVPN",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "ovpn",
-      "method": "OVPN-TCP",
-      "address": "104.18.1.51",
-      "port": 80,
-      "tier": "free",
-      "network": "cellcard",
-      "config": {
-        "host": "www.opensignal.com.sgctb2.asw315h.uk",
-        "remote": "www.opensignal.com.sgctb2.asw315h.uk",
-        "remotePort": 1194,
-        "remoteHostPort": "www.opensignal.com.sgctb2.asw315h.uk:1194",
-        "remoteProxy": "104.18.1.51:80",
-        "proto": "tcp-client",
-        "cipher": "AES-256-CBC",
-        "auth": "SHA1",
-        "compLzo": true,
-        "customOptions": false,
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "username": "a123",
-        "password": "123123",
-        "dns": "default",
-        "globalOptions": "client\ndev tun\nproto tcp-client\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nconnect-retry 2 300\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nfloat\nkeepalive 10 120",
-        "pem": "client\ndev tun\nproto tcp-client\nremote www.opensignal.com.sgctb2.asw315h.uk 1194\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nremote-cert-tls server\nhttp-proxy 104.16.125.32 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----\n</ca>\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nmachine-readable-output\nallow-recursive-routing\nifconfig-nowarn\nconnect-retry 2 300\ncomp-lzo\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\ncipher AES-256-CBC\nfloat\npreresolve\nkeepalive 10 120\nsetenv opt block-outside-dns\nsndbuf 0\nrcvbuf 0\nverb 3",
-        "ovpn": "client\ndev tun\nproto tcp-client\ncipher AES-256-CBC\nauth SHA1\ncomp-lzo\nresolv-retry infinite\nnobind\npersist-key\npersist-tun\nsetenv IV_GUI_VER \"HTTP Custom v5.1.26-RC77 (645)\"\nsetenv IV_SSO openurl,crtext\nsetenv IV_PLAT_VER \"35 15 arm64-v8a CPH 2261\"\nconnect-retry 2 300\nroute 0.0.0.0  0.0.0.0 vpn_gateway\ndhcp-option DNS 8.8.8.8\ndhcp-option DNS 8.8.4.4\nfloat\nkeepalive 10 120\nremote www.opensignal.com.sgctb2.asw315h.uk 1194\nhttp-proxy 104.18.1.51 80\nauth-user-pass\n<ca>\n-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----\n</ca>",
         "ca": "-----BEGIN CERTIFICATE-----\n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\n-----END CERTIFICATE-----"
       },
       "description": "Undertesting 🔧"
