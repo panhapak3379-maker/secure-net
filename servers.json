@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:37:11.033Z",
+  "updatedAt": "2026-12-16T17:55:49.704Z",
   "servers": [
     {
       "id": "server-mxqews7v-me",
@@ -9,7 +9,7 @@
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 8443,
-      "tier": "free",
+      "tier": "vip",
       "network": "metfone",
       "config": {
         "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
@@ -33,7 +33,7 @@
       "protocol": "vless",
       "address": "104.18.1.51",
       "port": 8443,
-      "tier": "free",
+      "tier": "vip",
       "network": "cellcard",
       "config": {
         "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
@@ -57,7 +57,7 @@
       "protocol": "vless",
       "address": "172.64.151.167",
       "port": 443,
-      "tier": "free",
+      "tier": "vip",
       "network": "metfone",
       "config": {
         "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
@@ -82,7 +82,7 @@
       "protocol": "vless",
       "address": "104.18.1.51",
       "port": 443,
-      "tier": "free",
+      "tier": "vip",
       "network": "cellcard",
       "config": {
         "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
