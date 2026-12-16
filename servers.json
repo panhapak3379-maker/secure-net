@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:55:49.704Z",
+  "updatedAt": "2026-12-16T17:59:16.183Z",
   "servers": [
     {
       "id": "server-mxqews7v-me",
@@ -349,7 +349,7 @@
       "tier": "free",
       "network": "metfone",
       "config": {
-        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
+        "uuid": "640006ea-e181-425e-a4ba-b281cbf651fa",
         "security": "none",
         "network": "ws",
         "path": "/ray",
@@ -369,7 +369,7 @@
       "tier": "free",
       "network": "cellcard",
       "config": {
-        "uuid": "f096dd25-29c5-410f-a947-47b3223a01d8",
+        "uuid": "640006ea-e181-425e-a4ba-b281cbf651fa",
         "security": "none",
         "network": "ws",
         "path": "/ray",
