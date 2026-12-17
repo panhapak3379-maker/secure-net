@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T19:30:35.660Z",
+  "updatedAt": "2026-12-17T19:45:34.754Z",
   "servers": [
     {
       "id": "server-mxqh4ndh-me",
       "name": "Server Normal",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
       "port": 2086,
       "tier": "premium",
       "config": {
-        "host": "kh2.vpnjz.com",
-        "username": "Kh2-vpnjantit.com",
+        "host": "vn2.vpnjz.com",
+        "username": "Vn2-vpnjantit.com",
         "password": "123456",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
@@ -24,16 +24,16 @@
     {
       "id": "server-mxqh4ndi-ce",
       "name": "Server Normal",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
+      "country": "Vietnam 🇻🇳",
+      "country_code": "VN",
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "104.18.1.51",
       "port": 2086,
       "tier": "premium",
       "config": {
-        "host": "kh2.vpnjz.com",
-        "username": "Kh2-vpnjantit.com",
+        "host": "vn2.vpnjz.com",
+        "username": "Vn2-vpnjantit.com",
         "password": "123456",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
         "dns": "default"
