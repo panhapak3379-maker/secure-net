@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:24:56.935Z",
+  "updatedAt": "2026-12-17T19:30:35.660Z",
   "servers": [
     {
       "id": "server-mxqh4ndh-me",
@@ -12,7 +12,7 @@
       "port": 2086,
       "tier": "premium",
       "config": {
-        "host": "",
+        "host": "kh2.vpnjz.com",
         "username": "Kh2-vpnjantit.com",
         "password": "123456",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
@@ -32,7 +32,7 @@
       "port": 2086,
       "tier": "premium",
       "config": {
-        "host": "",
+        "host": "kh2.vpnjz.com",
         "username": "Kh2-vpnjantit.com",
         "password": "123456",
         "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
