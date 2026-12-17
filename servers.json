@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-16T18:38:49.759Z",
+  "updatedAt": "2026-12-17T05:06:55.197Z",
   "servers": [
     {
       "id": "server-mxqh4ndh-me",
-      "name": "Test SSH",
+      "name": "Server Normal",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ssh",
@@ -15,15 +15,14 @@
         "host": "readyidc-01.dekwatt-vpn.xyz",
         "username": "iDThft5Ku0",
         "password": "iDThft5Ku0",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
       },
       "description": "Undertesting 🔧",
       "network": "metfone"
     },
     {
       "id": "server-mxqh4ndi-ce",
-      "name": "Test SSH",
+      "name": "Server Normal",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "ssh",
@@ -35,109 +34,10 @@
         "host": "readyidc-01.dekwatt-vpn.xyz",
         "username": "iDThft5Ku0",
         "password": "iDThft5Ku0",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]",
-        "dns": "default"
+        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
-    },
-    {
-      "id": "server-mxqews7v-me",
-      "name": "Server Khmer",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8443,
-      "tier": "vip",
-      "network": "metfone",
-      "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
-        "security": "tls",
-        "network": "grpc",
-        "path": "/",
-        "host": "kh.anajakvpn.de5.net",
-        "fingerprint": "chrome",
-        "sni": "kh.anajakvpn.de5.net",
-        "mode": "gun",
-        "alpn": "h2",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxqews7y-ce",
-      "name": "Server Khmer",
-      "country": "Cambodia 🇰🇭",
-      "country_code": "KH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 8443,
-      "tier": "vip",
-      "network": "cellcard",
-      "config": {
-        "uuid": "54559b72-bb08-4b76-a39d-b4f320fbec86",
-        "security": "tls",
-        "network": "grpc",
-        "path": "/",
-        "host": "kh.anajakvpn.de5.net",
-        "fingerprint": "chrome",
-        "sni": "kh.anajakvpn.de5.net",
-        "mode": "gun",
-        "alpn": "h2",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxqenxs1-me",
-      "name": "Low Ping",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 443,
-      "tier": "vip",
-      "network": "metfone",
-      "config": {
-        "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
-        "security": "tls",
-        "network": "grpc",
-        "path": "mekong",
-        "host": "vn.khmer.qzz.io",
-        "fingerprint": "chrome",
-        "sni": "vn.khmer.qzz.io",
-        "authority": "vn.khmer.qzz.io",
-        "mode": "gun",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
-    },
-    {
-      "id": "server-mxqenxs3-ce",
-      "name": "Low Ping",
-      "country": "Vietnam 🇻🇳",
-      "country_code": "VN",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 443,
-      "tier": "vip",
-      "network": "cellcard",
-      "config": {
-        "uuid": "386fe55c-c946-4c76-aa88-4aa17b561354",
-        "security": "tls",
-        "network": "grpc",
-        "path": "mekong",
-        "host": "vn.khmer.qzz.io",
-        "fingerprint": "chrome",
-        "sni": "vn.khmer.qzz.io",
-        "authority": "vn.khmer.qzz.io",
-        "mode": "gun",
-        "alpn": "h2,http/1.1",
-        "allowInsecure": false
-      },
-      "description": "Undertesting 🔧"
     },
     {
       "id": "server-mxqbpra2-me",
