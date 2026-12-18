@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:53:01.588Z",
+  "updatedAt": "2026-12-18T15:56:46.563Z",
   "servers": [
     {
       "id": "server-mxt633rg-me",
@@ -12,13 +12,13 @@
       "tier": "free",
       "network": "metfone",
       "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
         "security": "tls",
         "network": "ws",
         "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
+        "host": "mike2.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
+        "sni": "mike2.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -34,13 +34,13 @@
       "tier": "free",
       "network": "cellcard",
       "config": {
-        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "uuid": "a2226ea0-55ff-4ace-ad47-6348bc5663f6",
         "security": "tls",
         "network": "ws",
         "path": "/vless_juan",
-        "host": "mike1.smartssh.org",
+        "host": "mike2.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "mike1.smartssh.org",
+        "sni": "mike2.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
