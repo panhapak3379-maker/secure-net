@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-17T19:49:47.138Z",
+  "updatedAt": "2026-12-18T15:53:01.588Z",
   "servers": [
+    {
+      "id": "server-mxt633rg-me",
+      "name": "Server Gaming 🎮",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "metfone",
+      "config": {
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike1.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxt633rh-ce",
+      "name": "Server Gaming 🎮",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 443,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "756b846c-5494-4108-9415-9bc95c301cd9",
+        "security": "tls",
+        "network": "ws",
+        "path": "/vless_juan",
+        "host": "mike1.smartssh.org",
+        "fingerprint": "chrome",
+        "sni": "mike1.smartssh.org",
+        "allowInsecure": false
+      },
+      "description": "Undertesting 🔧"
+    },
     {
       "id": "server-mxorozil-me",
       "name": "Server Gaming🥈",
