@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:47:15.607Z",
+  "updatedAt": "2026-12-19T18:49:39.434Z",
   "servers": [
     {
       "id": "server-mxt633rg-me",
@@ -217,10 +217,10 @@
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
       "protocol": "vless",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 8080,
       "tier": "free",
-      "network": "all",
+      "network": "cellcard",
       "config": {
         "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
         "security": "none",
@@ -241,7 +241,7 @@
       "address": "172.64.151.167",
       "port": 8080,
       "tier": "free",
-      "network": "all",
+      "network": "metfone",
       "config": {
         "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
         "security": "none",
