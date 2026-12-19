@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "5.8.27",
+  "versionCode": 38,
+  "versionName": "5.8.28",
   "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/latest/download/SecureNetVPN-release.apk",
-  "notes": "Added interactive 7-Day & Monthly Bar Chart in Data Usage History"
+  "notes": "Fixed in-app Update & Sync over VPN on 0KB SIM (HTTP proxy 10809)"
 }
