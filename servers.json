@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T14:38:08.081Z",
+  "updatedAt": "2026-12-21T16:28:58.923Z",
   "servers": [
     {
       "id": "server-mxxdpi3c-me",
-      "name": "Metfone · Server Gaming 🎮",
+      "name": "Server Gaming 🎮",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -25,7 +25,7 @@
     },
     {
       "id": "server-mxxdpi3d-ce",
-      "name": "Cellcard · Server Gaming 🎮",
+      "name": "Server Gaming 🎮",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -136,18 +136,19 @@
     {
       "id": "server-mxnf395m-me",
       "name": "Server Normal",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "172.64.151.167",
-      "port": 8880,
+      "port": 2086,
       "tier": "free",
       "config": {
-        "host": "sg-cb03.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+        "host": "readyidc-01.dekwatt-vpn.xyz",
+        "username": "iDThft5Ku0",
+        "password": "iDThft5Ku0",
+        "payload": "GET / HTTP/1.1[crlf]Host: readyidc-01.dekwatt-vpn.xyz[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
       },
       "description": "Undertesting 🔧",
       "network": "metfone"
@@ -155,18 +156,19 @@
     {
       "id": "server-mxnf395n-ce",
       "name": "Server Normal",
-      "country": "Singapore 🇸🇬",
-      "country_code": "SG",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
       "protocol": "ssh",
       "method": "SSH-WS",
       "address": "104.18.1.51",
-      "port": 8880,
+      "port": 2086,
       "tier": "free",
       "config": {
-        "host": "sg-cb03.noninternet.win",
-        "username": "single",
-        "password": "new1993",
-        "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+        "host": "readyidc-01.dekwatt-vpn.xyz",
+        "username": "iDThft5Ku0",
+        "password": "iDThft5Ku0",
+        "payload": "GET / HTTP/1.1[crlf]Host: readyidc-01.dekwatt-vpn.xyz[crlf]Upgrade: websocket[crlf][crlf]",
+        "dns": "default"
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
@@ -252,6 +254,44 @@
         "sni": "free10june.sksvpn.shop"
       },
       "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-mxxhirp1-ce",
+      "name": "Server Normal 1",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "104.18.1.51",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "sg-cb03.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: sg-cb03.noninternet.win[crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+      },
+      "description": "Undertesting 🔧",
+      "network": "cellcard"
+    },
+    {
+      "id": "server-mxxhirp0-me",
+      "name": "Server Normal 1",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "ssh",
+      "method": "SSH-WS",
+      "address": "172.64.151.167",
+      "port": 8880,
+      "tier": "free",
+      "config": {
+        "host": "sg-cb03.noninternet.win",
+        "username": "single",
+        "password": "new1993",
+        "payload": "GET / HTTP/1.1[crlf]Host: sg-cb03.noninternet.win[crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]"
+      },
+      "description": "Undertesting 🔧",
+      "network": "metfone"
     }
   ],
   "announcement": {
