@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "5.8.28",
+  "versionCode": 44,
+  "versionName": "5.8.34",
   "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/latest/download/SecureNetVPN-release.apk",
-  "notes": "Fixed in-app Update & Sync over VPN on 0KB SIM (HTTP proxy 10809)"
+  "notes": "Auto-number duplicate servers, sort by flag & number, and accurate background VPN presence in Telegram Bot"
 }
