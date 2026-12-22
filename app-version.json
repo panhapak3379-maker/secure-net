@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "5.8.34",
+  "versionCode": 45,
+  "versionName": "5.8.35",
   "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/latest/download/SecureNetVPN-release.apk",
-  "notes": "Auto-number duplicate servers, sort by flag & number, and accurate background VPN presence in Telegram Bot"
+  "notes": "Restored full-size Home UI cards & connect button"
 }
