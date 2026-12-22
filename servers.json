@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:28:58.923Z",
+  "updatedAt": "2026-12-22T16:19:25.930Z",
   "servers": [
     {
       "id": "server-mxxdpi3c-me",
@@ -172,46 +172,6 @@
       },
       "description": "Undertesting 🔧",
       "network": "cellcard"
-    },
-    {
-      "id": "server-mxnexd14-me",
-      "name": "Gaming Prem 🥇",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "172.64.151.167",
-      "port": 8080,
-      "tier": "premium",
-      "network": "metfone",
-      "config": {
-        "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "free10june.sksvpn.shop",
-        "fingerprint": "chrome"
-      },
-      "description": "អាចលេងហ្គេមបាន Ms ទាប 🎮"
-    },
-    {
-      "id": "server-mxnexd14-ce",
-      "name": "Gaming Prem 🥇",
-      "country": "Thailand 🇹🇭",
-      "country_code": "TH",
-      "protocol": "vless",
-      "address": "104.18.1.51",
-      "port": 8080,
-      "tier": "premium",
-      "network": "cellcard",
-      "config": {
-        "uuid": "1761c611-89aa-4476-e142-555eafb4c419",
-        "security": "none",
-        "network": "ws",
-        "path": "/",
-        "host": "free10june.sksvpn.shop",
-        "fingerprint": "chrome"
-      },
-      "description": "អាចលេងហ្គេមបាន Ms ទាប 🎮"
     },
     {
       "id": "server-mxneusbz-me",
