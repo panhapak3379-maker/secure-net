@@ -1,6 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "5.8.35",
+  "versionCode": 46,
+  "versionName": "5.8.36",
+  "title": "🚀 មានជំនាន់ថ្មី v5.8.36!",
   "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/latest/download/SecureNetVPN-release.apk",
-  "notes": "Restored full-size Home UI cards & connect button"
+  "notes": "- ដក OpenVPN និង Ads ចេញ (ទំហំតូច 32 MB)\n- បង្ហាញ Life Time Key\n- បង្កើនល្បឿន V2Ray",
+  "forceUpdate": true
 }
