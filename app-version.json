@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "5.8.36",
-  "title": "🚀 មានជំនាន់ថ្មី v5.8.36!",
-  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/latest/download/SecureNetVPN-release.apk",
-  "notes": "- ដក OpenVPN និង Ads ចេញ (ទំហំតូច 32 MB)\n- បង្ហាញ Life Time Key\n- បង្កើនល្បឿន V2Ray",
+  "versionCode": 47,
+  "versionName": "5.8.37",
+  "title": "🚀 មានជំនាន់ថ្មី v5.8.37! (Fix ភាសារ)",
+  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/download/v5.8.37/SecureNetVPN-release.apk",
+  "notes": "- កែសម្រួលកុំឱ្យអេក្រង់លោតដល់កន្លែងថ្ម (Android 15)\n- បកប្រែភាសាខ្មែរឱ្យកាន់តែពេញលេញ\n- បង្ហាញ Metfone ឬ Cellcard តែ១ក្នុង Select Server",
   "forceUpdate": true
 }
