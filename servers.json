@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T19:28:03.329Z",
+  "updatedAt": "2026-12-24T07:45:05.151Z",
   "servers": [
     {
       "id": "server-mxorozil-me",
-      "name": "Server Gaming🥈",
+      "name": "Server Gaming 🎮 3",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -25,7 +25,7 @@
     },
     {
       "id": "server-mxorozil-ce",
-      "name": "Server Gaming 🥈",
+      "name": "Server Gaming 🎮 3",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -47,7 +47,7 @@
     },
     {
       "id": "server-mxoro3ly-me",
-      "name": "Server Gaming 🥇",
+      "name": "Server Gaming 🎮 4",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
@@ -69,7 +69,7 @@
     },
     {
       "id": "server-mxoro3lz-ce",
-      "name": "Server Gaming 🥇",
+      "name": "Server Gaming 🎮 4",
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
