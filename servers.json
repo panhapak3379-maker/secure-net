@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:45:05.151Z",
+  "updatedAt": "2026-12-24T10:32:52.626Z",
   "servers": [
     {
       "id": "server-mxorozil-me",
@@ -262,15 +262,15 @@
       "address": "104.18.1.51",
       "port": 443,
       "tier": "vip",
-      "network": "cellcard",
+      "network": "all",
       "config": {
-        "uuid": "f906a918-ce6e-4593-a9be-1d4e39ded7a6",
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
         "security": "tls",
         "network": "ws",
-        "path": "/MKK/v1",
-        "host": "mkkhyper2026.citymart-myanmar.asia",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "mkkhyper2026.citymart-myanmar.asia",
+        "sni": "mike3.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
@@ -281,18 +281,18 @@
       "country": "Singapore 🇸🇬",
       "country_code": "SG",
       "protocol": "vless",
-      "address": "172.64.151.167",
+      "address": "104.18.1.51",
       "port": 443,
       "tier": "vip",
-      "network": "metfone",
+      "network": "all",
       "config": {
-        "uuid": "f906a918-ce6e-4593-a9be-1d4e39ded7a6",
+        "uuid": "3dc82397-4f37-40b7-836a-ee81fc14a2f4",
         "security": "tls",
         "network": "ws",
-        "path": "/MKK/v1",
-        "host": "mkkhyper2026.citymart-myanmar.asia",
+        "path": "/vless_juan",
+        "host": "mike3.smartssh.org",
         "fingerprint": "chrome",
-        "sni": "mkkhyper2026.citymart-myanmar.asia",
+        "sni": "mike3.smartssh.org",
         "allowInsecure": false
       },
       "description": "Undertesting 🔧"
