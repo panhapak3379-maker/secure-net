@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:11:40.671Z",
+  "updatedAt": "2026-12-25T15:00:12.136Z",
   "servers": [
     {
       "id": "server-mxorozil-me",
@@ -263,6 +263,48 @@
       "port": 80,
       "tier": "vip",
       "network": "all",
+      "config": {
+        "uuid": "4649e3e8-ed9e-43d7-a2e2-e5bded47e80e",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "udpsg.kokyaw.online",
+        "fingerprint": "chrome",
+        "sni": "udpsg.kokyaw.online"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-my34a1ju-ce",
+      "name": "Server Gaming 🎮 2",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 80,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "4649e3e8-ed9e-43d7-a2e2-e5bded47e80e",
+        "security": "none",
+        "network": "ws",
+        "path": "/",
+        "host": "udpsg.kokyaw.online",
+        "fingerprint": "chrome",
+        "sni": "udpsg.kokyaw.online"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-my34a1jt-me",
+      "name": "Server Gaming 🎮 2",
+      "country": "Singapore 🇸🇬",
+      "country_code": "SG",
+      "protocol": "vless",
+      "address": "172.64.151.167",
+      "port": 80,
+      "tier": "free",
+      "network": "metfone",
       "config": {
         "uuid": "4649e3e8-ed9e-43d7-a2e2-e5bded47e80e",
         "security": "none",
