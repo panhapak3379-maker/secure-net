@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "5.8.39",
-  "title": "🚀 មានជំនាន់ថ្មី v5.8.39! (Fix Smooth)",
-  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/download/v5.8.39/SecureNetVPN-release.apk",
-  "notes": "- Fix Smooth\n- បកប្រែភាសាខ្មែរក្នុង VIP បានបើក\n- កែសម្រួលល្បឿន និងស្ថិរភាពប្រព័ន្ធ",
+  "versionCode": 50,
+  "versionName": "5.8.40",
+  "title": "🚀 មានជំនាន់ថ្មី v5.8.40!",
+  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/download/v5.8.40/SecureNetVPN-release.apk",
+  "notes": "- ផ្ទាំង Live Logs បែបថ្មី (អូសស្តាំដើម្បីបើក)\n- បន្ថែម Server Message ពេលភ្ជាប់ VPN\n- ជួសជុលពាក្យ Total ក្នុងភាសាអង់គ្លេស",
   "forceUpdate": true
 }
