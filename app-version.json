@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "5.8.43",
-  "title": "🚀 មានជំនាន់ថ្មី v5.8.43!",
-  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/download/v5.8.43/SecureNetVPN-release.apk",
-  "notes": "- កែសម្រួលបញ្ហាអេក្រង់លោតដល់ភាគរយថ្មលើ Android 15 / Android 16",
+  "versionCode": 54,
+  "versionName": "5.8.44",
+  "title": "🚀 មានជំនាន់ថ្មី v5.8.44!",
+  "apkUrl": "https://github.com/panhapak3379-maker/secure-net/releases/download/v5.8.44/SecureNetVPN-release.apk",
+  "notes": "- កែសម្រួលបញ្ហា TLS config error លើ Server Gaming\n- បង្ហាញសារ Error ពេញលេញក្នុង Live Logs",
   "forceUpdate": true
 }
