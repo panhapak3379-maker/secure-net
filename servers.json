@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:08:50.844Z",
+  "updatedAt": "2026-12-27T14:20:56.414Z",
   "servers": [
     {
       "id": "server-mxorozil-me",
@@ -233,7 +233,27 @@
       "description": "Undertesting 🔧"
     },
     {
-      "id": "server-my5xbrro",
+      "id": "server-my5xrf2l-ce",
+      "name": "Server Gaming 🎮",
+      "country": "Thailand 🇹🇭",
+      "country_code": "TH",
+      "protocol": "vless",
+      "address": "104.18.1.51",
+      "port": 8080,
+      "tier": "free",
+      "network": "cellcard",
+      "config": {
+        "uuid": "fcd58b76-f333-4888-ba68-9d3c623ec7e0",
+        "security": "tls",
+        "network": "ws",
+        "path": "/v2ray",
+        "host": "free6june.sksvpn.shop",
+        "fingerprint": "chrome"
+      },
+      "description": "Undertesting 🔧"
+    },
+    {
+      "id": "server-my5xrf2k-me",
       "name": "Server Gaming 🎮",
       "country": "Thailand 🇹🇭",
       "country_code": "TH",
@@ -241,15 +261,14 @@
       "address": "172.64.151.167",
       "port": 8080,
       "tier": "free",
-      "network": "all",
+      "network": "metfone",
       "config": {
         "uuid": "fcd58b76-f333-4888-ba68-9d3c623ec7e0",
         "security": "tls",
         "network": "ws",
         "path": "/v2ray",
         "host": "free6june.sksvpn.shop",
-        "fingerprint": "chrome",
-        "sni": "free6june.sksvpn.shop"
+        "fingerprint": "chrome"
       },
       "description": "Undertesting 🔧"
     }
